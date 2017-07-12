@@ -2,8 +2,9 @@
 
 ## 1. IntelliJ
 
-### 1. Import Project
-
+### Import Project
+1. 프로젝트를 Maven 프로젝트로 선택하여 Import를 한다.
+2. Auto import를 체크한 후 import를 완료한다.
 ### 2. Add Dependency
 
 ## 2. Eclipse
