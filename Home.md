@@ -5,15 +5,15 @@
 > **안윤근, 오지강, 오용택, 이기찬, 이학진**
 
 ## 2. Milestone
-![Milestone](https://github.com/)
+![Milestone](https://github.com/SELab-IoT/IoT-Documents/)
 
 ## 3. Materials(References)
-> See [Materials(References)](https://github.com/SELab-IoT/XACML-Server/wiki/Materials(References))
+> See [Materials(References)](https://github.com/SELab-IoT/IoT-Documents/wiki/Materials(References))
 
 ## 4. Getting Started
 ### PDP Develop
-* [For IntelliJ](https://github.com/SELab-IoT/XACML-Server/wiki/PDP-Develop#1-intellij)
-* [For Eclipse](https://github.com/SELab-IoT/XACML-Server/wiki/PDP-Develop#2-eclipse)
+* [For IntelliJ](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Getting-Started#1-intellij)
+* [For Eclipse](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Getting-Started#2-eclipse)
 
 ### PAP Develop
 > TBA
