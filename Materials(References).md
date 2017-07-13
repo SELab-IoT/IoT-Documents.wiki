@@ -8,6 +8,8 @@
 
 ## 4. XACML
 XACML(eXtensible Access Control Markup Language)는 접근 제어만을 위해 개발된 오아시스 표준의 접근 제어 언어 및 아키텍처를 의미한다.
+![Axiomatics Blog(White Paper)](https://www.axiomatics.com/blog/)
+![XACML 3.0 Standard Document](http://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html)
 
 
 ## 5. IoT Platform Standard
