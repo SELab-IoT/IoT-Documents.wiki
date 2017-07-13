@@ -9,7 +9,7 @@
 13. Research on QOS Policy Conflict Detection and Resolution Technology 
 14. Dynamic Policy Conflict Analysis for Collaborative Web Services 
 15. Study on the Policy Conflict Detection in the Security Management Model 
-16.A Study on Policy Conflicts Analysis of Multi-Domain Access Control in Clouds
+16. A Study on Policy Conflicts Analysis of Multi-Domain Access Control in Clouds
 17. A device-centric policy conflict in IoT
 18. A Prototype for Solving Conflicts in XACML-based e-Health Policies∗
 19. A Static ABAC Policy Conflict Resolution Algorithm 
@@ -18,8 +18,8 @@
 22. A Privacy Policy Conflict Detection Method based on Sub-graph Isomorphism 
 23. Analysis of Adaptive Policy-based Approach to Avoid Policy Conflicts 
 24. Knowledge-based Policy Conflict Analysis in Mobile Social Networks 
-25.Privacy preserving access control policy and algorithms for conflicting problems
-26.Detecting Conflicts inABAC Policies with Rule-reduction and Binary-search Techniques
+25. Privacy preserving access control policy and algorithms for conflicting problems
+26. Detecting Conflicts inABAC Policies with Rule-reduction and Binary-search Techniques
 27. Conflicts Analysis and Resolution for Access Control Policies 
 28. A CAUTIONARY NOTE ABOUT POLICY CONFLICT RESOLUTION 
 
