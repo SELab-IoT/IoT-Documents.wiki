@@ -6,14 +6,14 @@
 
 ## 3. Policy Conflict Papaers
 정책 충돌 문제는 IoT 환경 뿐만 아니라 다양한 분야 및 시스템에서 일어났고 이를 해결하기 위한 많은 노력이 있어왔다. 이와 관련된 여러 논문을 통해 여러 해결 방법들을 확인하여 불필요한 노력을 방지하도록 한다. 또한 이를 통해 의미있는 연구 방법을 좀 더 심층적으로 모색하여 향후 솔루션을 개발하는데 참고할 수 있도록 한다. 특히 정책 충돌은 어떤 시스템에서 발생하던지 간에 일정한 문제의 공통적인 부분이 존재함을 확인하고 IoT 환경에서 그 문제가 어떻게 심화되고 해결할 것인지에 대해 유념하도록 한다.  
-13. Research on QOS Policy Conflict Detection and Resolution Technology  
-1. 네트워크 관리 시스템에서의 QoS 관리 정책 충돌을 탐지, 해결하고자 하였다.  
-14. Dynamic Policy Conflict Analysis for Collaborative Web Services  
-15. Study on the Policy Conflict Detection in the Security Management Model  
-16. A Study on Policy Conflicts Analysis of Multi-Domain Access Control in Clouds  
-17. A device-centric policy conflict in IoT  
-18. A Prototype for Solving Conflicts in XACML-based e-Health Policies∗  
-19. A Static ABAC Policy Conflict Resolution Algorithm  
+* 13. Research on QOS Policy Conflict Detection and Resolution Technology  
+네트워크 관리 시스템에서의 QoS 관리 정책 충돌을 탐지, 해결하고자 하였다.  
+* 14. Dynamic Policy Conflict Analysis for Collaborative Web Services  
+* 15. Study on the Policy Conflict Detection in the Security Management Model  
+* 16. A Study on Policy Conflicts Analysis of Multi-Domain Access Control in Clouds  
+* 17. A device-centric policy conflict in IoT  
+* 18. A Prototype for Solving Conflicts in XACML-based e-Health Policies∗  
+* 19. A Static ABAC Policy Conflict Resolution Algorithm  
 20. Policy Conflict Management using XACML  
 21. A conflict detection approach for XACML policies on hierarchical resources  
 22. A Privacy Policy Conflict Detection Method based on Sub-graph Isomorphism  
@@ -35,3 +35,5 @@ XACML에 대한 정보는 아래의 링크를 통해 얻을 수 있으며 이러
 ## 5. IoT Platform Standard
 OCF는 전신인 OIC에서 제안된 Technical Specification를 그대로 이어받았으나 ACL을 이용한 접근 제어정도에 머물러있고 oneM2M은 비교적 구체적으로 아키텍쳐와 함께 제안하고 있기 때문에 oneM2M의 spec을 분석하고 표준에서 제안하고 있는 것과 한계를 명확히 파악할 수 있어야 한다. 
 또한 프로젝트 솔루션은 oneM2M 표준을 인증받을 수 있도록 하는 요구사항을 만족하도록 해야한다.
+
+***
