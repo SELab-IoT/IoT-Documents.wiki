@@ -10,6 +10,7 @@
 #### 13. Research on QOS Policy Conflict Detection and Resolution Technology  
 > 네트워크 관리 시스템에서의 QoS 관리 정책 충돌을 탐지, 해결하고자 하였다.  
 #### 14. Dynamic Policy Conflict Analysis for Collaborative Web Services  
+> 웹서비스간의 Collaborative한 환경에서의 서비스간의정책충돌을탐지
 #### 15. Study on the Policy Conflict Detection in the Security Management Model  
 #### 16. A Study on Policy Conflicts Analysis of Multi-Domain Access Control in Clouds  
 #### 17. A device-centric policy conflict in IoT  
