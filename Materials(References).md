@@ -6,6 +6,22 @@
 
 ## 3. Policy Conflict Papaers
 정책 충돌 문제는 IoT 환경 뿐만 아니라 다양한 분야 및 시스템에서 일어났고 이를 해결하기 위한 많은 노력이 있어왔다. 이와 관련된 여러 논문을 통해 여러 해결 방법들을 확인하여 불필요한 노력을 방지하도록 한다. 또한 이를 통해 의미있는 연구 방법을 좀 더 심층적으로 모색하여 향후 솔루션을 개발하는데 참고할 수 있도록 한다. 특히 정책 충돌은 어떤 시스템에서 발생하던지 간에 일정한 문제의 공통적인 부분이 존재함을 확인하고 IoT 환경에서 그 문제가 어떻게 심화되고 해결할 것인지에 대해 유념하도록 한다.
+13. Research on QOS Policy Conflict Detection and Resolution Technology 
+14. Dynamic Policy Conflict Analysis for Collaborative Web Services 
+15. Study on the Policy Conflict Detection in the Security Management Model 
+16.A Study on Policy Conflicts Analysis of Multi-Domain Access Control in Clouds
+17. A device-centric policy conflict in IoT
+18. A Prototype for Solving Conflicts in XACML-based e-Health Policies∗
+19. A Static ABAC Policy Conflict Resolution Algorithm 
+20. Policy Conflict Management using XACML 
+21. A conflict detection approach for XACML policies on hierarchical resources 
+22. A Privacy Policy Conflict Detection Method based on Sub-graph Isomorphism 
+23. Analysis of Adaptive Policy-based Approach to Avoid Policy Conflicts 
+24. Knowledge-based Policy Conflict Analysis in Mobile Social Networks 
+25.Privacy preserving access control policy and algorithms for conflicting problems
+26.Detecting Conflicts inABAC Policies with Rule-reduction and Binary-search Techniques
+27. Conflicts Analysis and Resolution for Access Control Policies 
+28. A CAUTIONARY NOTE ABOUT POLICY CONFLICT RESOLUTION 
 
 ## 4. XACML
 XACML(eXtensible Access Control Markup Language)는 접근 제어만을 위해 개발된 OASIS 표준의 접근 제어 언어 및 아키텍처를 의미한다.
