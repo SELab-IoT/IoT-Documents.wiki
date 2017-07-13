@@ -14,9 +14,13 @@
 #### 15. Study on the Policy Conflict Detection in the Security Management Model  
 > security management model 에서의 정책 충돌을 해결하기 위해 충돌 유형을 분류별로 라이브러리에 저장하고 이를 이용하는 시도를 하였다.
 #### 16. A Study on Policy Conflicts Analysis of Multi-Domain Access Control in Clouds  
+> 클라우드 기반 멀티 도메인 RBAC 시스템에서의 충돌 분석을 제시하였다.
 #### 17. A device-centric policy conflict in IoT  
+> WoT 시스템 상에서 디바이스의 지속가능하고 안전한 활용을 위한 정책 충돌 분석을 서술하였다.
 #### 18. A Prototype for Solving Conflicts in XACML-based e-Health Policies∗  
+> XACML 기반의 E-Health 정책 충돌을 해결하기 위해서 Combining Algorithm을 확장하는 시도를 하였다.
 #### 19. A Static ABAC Policy Conflict Resolution Algorithm  
+> 정책의 condition attribute 의 중요도를 판별하는 조건부 확률 공식과 Bayesian formula 를 활용하여 Static 하게 정책 충돌을 해결하고자 하였다.
 #### 20. Policy Conflict Management using XACML  
 #### 21. A conflict detection approach for XACML policies on hierarchical resources  
 #### 22. A Privacy Policy Conflict Detection Method based on Sub-graph Isomorphism  
