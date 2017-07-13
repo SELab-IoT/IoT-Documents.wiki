@@ -22,14 +22,24 @@
 #### 19. A Static ABAC Policy Conflict Resolution Algorithm  
 > 정책의 condition attribute 의 중요도를 판별하는 조건부 확률 공식과 Bayesian formula 를 활용하여 Static 하게 정책 충돌을 해결하고자 하였다.
 #### 20. Policy Conflict Management using XACML  
+> OCF의 Technical specification에서 사용했던 ACL을 XACML로 변환하여 Combining Algorithm 으로 문제를 일부 해결하고자 하였다.
 #### 21. A conflict detection approach for XACML policies on hierarchical resources  
+> 수학적으로 정책의 구성요소를 쪼개 그래프로 만들어 해결하고자 하였다.
 #### 22. A Privacy Policy Conflict Detection Method based on Sub-graph Isomorphism  
+> 수학적으로 정책의 구성요소를 쪼개 그래프로 만들어 해결하고자 하였다.
 #### 23. Analysis of Adaptive Policy-based Approach to Avoid Policy Conflicts  
+> 기존의 프레임워크(PobMC)에서 발생하는 충돌을 패턴별로 분석하여 해결하고자 하였다.
 #### 24. Knowledge-based Policy Conflict Analysis in Mobile Social Networks  
+> 모바일 네트워크 환경을 반영하여 정책의 모델을 Knowledge-based로 새로 정의하고 그에 맞추어 충돌을 탐지하는 로직을 세운 프레임워크의 개발을 시도하였다.
 #### 25. Privacy preserving access control policy and algorithms for conflicting problems  
+> 의도치 않은 접근 제어 결정으로 인한 프라이버시 노출을 방지하기 위해서 모델 정의 및 충돌 패턴 분석을 실시하였다.
 #### 26. Detecting Conflicts inABAC Policies with Rule-reduction and Binary-search Techniques  
+> ABAC 모델에서의 정책 모델에서 rule reduction, binary search 등의 방법을 동원해 충돌 탐지를 시도하였다.
 #### 27. Conflicts Analysis and Resolution for Access Control Policies  
+> 정책 충돌을 Modality, Redundancy, Potential 세 분류로 특정하고 각각 그에 맞춘 알고리즘을 제시하였다.
 #### 28. A CAUTIONARY NOTE ABOUT POLICY CONFLICT RESOLUTION  
+> 자동화된 정책 충돌 탐지 및 해소 알고리즘이나 프레임워크를 도입해도 정책을 다시 분석하고 재수립 해야한다면, 유저가 주의깊게 정책을 분석하고 재작성할 수 있도록 하는 정책 구조와 재작성 원칙들을 가이드라인으로 제시하자고 제안하였다.
+> 프로젝트의 방향성과 부분적으로 일치하기 때문에 반드시 읽어둬야할 논문.
 
 ## 4. XACML
 XACML(eXtensible Access Control Markup Language)는 접근 제어만을 위해 개발된 OASIS 표준의 접근 제어 언어 및 아키텍처를 의미한다.
