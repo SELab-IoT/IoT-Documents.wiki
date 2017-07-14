@@ -5,7 +5,7 @@
 > **안윤근, 오지강, 오용택, 이기찬, 이학진**
 
 ## 2. Milestone
-![Milestone](https://github.com/SELab-IoT/IoT-Documents/)
+![Milestone](https://github.com/SELab-IoT/IoT-Documents/blob/master/Diagrams/milestone.png?raw=true)
 
 ## 3. Materials(References)
 > See [Materials(References)](https://github.com/SELab-IoT/IoT-Documents/wiki/Materials(References))
