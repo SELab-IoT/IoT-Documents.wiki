@@ -22,6 +22,6 @@
 > TBA
 
 ## 5. Progress
-* [PDP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Progress) (TBA)
+* [PDP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Progress)
 * [PEP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PEP-Progress) (TBA)
 * [PAP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PAP-Progress) (TBA)
