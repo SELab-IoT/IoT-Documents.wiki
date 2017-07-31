@@ -1,0 +1,54 @@
+# PDP Progress
+> PDP 개발일지입니다.  
+내용이 다소 정리하기 어려워 우선 자세히 작성했습니다.
+
+## 6/29: PDP Develop Kick-off
+> Balana 엔진을 라이브러리화(jar export)하여 프로젝트에 임포트했습니다.  
+각종 디펜던시를 추가하기 쉽게 Maven 프로젝트로 생성했습니다.  
+우선, 이전에 작성한 아버지와 자동차 샘플을 넣어놨습니다.  
+
+## ~ 7/13: Project Setup
+> Maven 숙련도가 낮아 pom.xml 작성에 난항을 겪었습니다.
+Eclipse와 IntelliJ 어느 IDE에서도 Project Import 즉시 별도의 작업없이 개발가능하도록(IDE Agnostic) 프로젝트 설정을 완료했습니다.
+
+## ~ 7/19: PDP Web Server 개발
+> 우선 HTTP로 XACML Request를 받으면 샘플코드의 정책으로 평가를 한 후 결과를 반환하는 코드를 작성했습니다.
+
+## ~ 7/30: 각종 Issue 해결
+> 원래 생각한 것은 매우 단순했습니다.  
+"PEP가 XACML Request를 PDP에게 보내면, PDP는 PEP에게 XACML Response를 되돌려준다."  
+뿐이었으나, PDP에게 Request를 보내는 PEP가 복수인 경우 고려해야할 부분이 상당수 존재했습니다.  
+
+> 고찰 1. PDP는 정책을 로드할 때, 하나의 디렉토리를 지정해서 해당 디렉토리에 있는 모든 정책파일을 로드합니다.  
+만약 PEP에 따라 디렉토리가 달라진다고 할 때, PDP는 평가 요청이 어떤 PEP에서 왔는지 식별하고 
+해당 PEP의 디렉토리를 선택하여 정책을 리로드 해야합니다.  
+그러나, 아두이노의 경우 별도의 저장장치가 없어 자신이 누구인지 식별할 방법이 없고,
+PDP는 해당 PEP와 관련된 정책 디렉토리 이름을 알 수가 없습니다.  
+또한 정책을 로드하는 Balana 객체의 경우 Singleton 객체일 뿐더러, 
+별도의 setter 없이 생성자로 값을 집어넣기 때문에 리로드 자체가 불가능합니다.  
+거기에 더해, 하나의 PEP가 하나의 정책 디렉토리와 연관되는 경우라면 일련의 PEPID와 디렉토리명의 맵핑규칙만 생각하면 되지만
+여러개의 디렉토리와 연관된다면 별도의 파일이나 데이터베이스에 이를 기록할 필요가 있습니다.  
+우선, PEP하나는 하나의 디렉토리에만 연관된다고 가정하고 PEP를 라즈베리파이로 개발하는 것으로 PEP 식별 문제를 해결했습니다.  
+객체 생성문제는 Balana 객체가 아닌, PDP와 PDPConfig 객체를 매 요청마다 새로 생성하는 것으로 해결했으나 
+추후 부하문제가 발생하는지 여부를 살펴볼 필요가 있습니다.  
+
+> 고찰 2. SampleAttributeFinderModule에 관해..  
+기존 샘플코드를 살펴보면 SampleAttributeFinderModule.java가 존재합니다.  
+역할을 살펴보면, 예를들어 fred라는 값을 받으면 role: father로 바꿔주고 정책 평가시 Designator에 대입하는 역할을 합니다.  
+그러나, 이러한 AttributeFinderModule은 Domain-specific 하기 때문에 PEP에 따라 달라집니다.  
+그렇다고 PEP에 따라 다른 AttributeFinderModule을 동적으로 생성하는 것도 무리가 있습니다.  
+AttributeFinderModule에서 설명하기 다소 난감한 문제들(e.g. 복수의 Subject, 사용자 정의 속성 등)이 있으나,
+다행히 정책과 XACML 리퀘스트를 적절하게 작성하는 것으로 AttributeFinderModule을 별도로 구현하지 않고 해결할 수 있었습니다.  
+(리퀘스트와 정책의 Category 및 Attribute Id를 일치시키고, <Subjects> 구문을 사용하는 것으로 해결했습니다.)
+
+> 고찰 3. config.xml에 관해..
+config.xml을 통해 PolicyFinderModule이나 AttributeFinderModule 등을 지정하고 정책 조합 알고리즘을 지정할 수 있습니다.  
+또한, pdp 이름을 지정하는 것으로 하나의 config.xml을 통해 여러 pdp의 설정을 지정할 수 있습니다.  
+다만 고려할점은 config.xml을 동적으로 편집할 수 없으며, 모듈이나 디렉토리 등을 지정하는 경로가 절대경로라는 점입니다.  
+
+> 고찰 4. Platform Server의 필요성에 관해..(별논)
+정책 편집기에서 정책 작성자가 정책을 작성하기 위해서는 어떤 PEP 혹은 엔티티가 플랫폼상에 존재하는지 파악할 필요가 있습니다.  
+일반 사용자가 정책을 작성하기 위해서는 정책 편집기에서 이를 파악하고 사용자가 쉽게 선택할 수 있도록 GUI를 제공해야 합니다.  
+결국, PEP와 PEP의 엔티티를 관리하는(더 나아가 플랫폼 전체를 관리하는) 플랫폼 서버가 필요할 수 있습니다.
+PAP(Policy Editor) 및 플랫폼 서버의 개발에 대해서는 차후 논의할 필요가 있습니다.
+
