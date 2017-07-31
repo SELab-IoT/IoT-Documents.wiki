@@ -15,8 +15,13 @@
 * [For IntelliJ](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Getting-Started#1-intellij)
 * [For Eclipse](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Getting-Started#2-eclipse)
 
+### PEP Develop
+> TBA
+
 ### PAP Develop
 > TBA
 
-### Arduino Edison  Setup
-> TBA
+## 5. Progress
+* [PDP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Progress) (TBA)
+* [PEP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PEP-Progress) (TBA)
+* [PAP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PAP-Progress) (TBA)
