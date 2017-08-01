@@ -34,10 +34,13 @@ PDP는 해당 PEP와 관련된 정책 디렉토리 이름을 알 수가 없습�
 
 > 고찰 2. SampleAttributeFinderModule에 관해..  
 기존 샘플코드를 살펴보면 SampleAttributeFinderModule.java가 존재합니다.  
-역할을 살펴보면, 예를들어 fred라는 값을 받으면 role: father로 바꿔주고 정책 평가시 Designator에 대입하는 역할을 합니다.  
+역할을 살펴보면, 예를들어 fred라는 값을 받으면 role: father로 바꿔주고 role: family를 추가한다음 정책 평가시 Designator에 대입하는 역할을 합니다.  
 그러나, 이러한 AttributeFinderModule은 Domain-specific 하기 때문에 PEP에 따라 달라집니다.  
+이러한 부분은 PEP에게 맡기거나 별도의 Attribute를 관리하는 곳을 만들어 바꿔줄 수 있도록 하면 PDP Server에는 
+role: father이 오도록 할 수 있습니다.  
+하지만 father은 XACML 정책 내에서 father로 인식이 되어야함과 동시에 family로도 인식이 되어야합니다. 이러한 역할을 AttributeFinderModule에서 하기 때문에 PEP에 따라 다른 AttributeFinderModule이 필요하게 됩니다. 혹은 데이터베이스 등을 통해 매 요청마다 검색하여 추가해야합니다.  
 그렇다고 PEP에 따라 다른 AttributeFinderModule을 동적으로 생성하는 것도 무리가 있습니다.  
-AttributeFinderModule에서 설명하기 다소 난감한 문제들(e.g. 복수의 Subject, 사용자 정의 속성 등)이 있으나,
+AttributeFinderModule에서 설명하기 다소 난감한 문제들(e.g. 복수의 Subject, 사용자 정의 속성 등)이 있으나,  
 다행히 정책과 XACML 리퀘스트를 적절하게 작성하는 것으로 AttributeFinderModule을 별도로 구현하지 않고 해결할 수 있었습니다.  
 (리퀘스트와 정책의 Category 및 Attribute Id를 일치시키고, <Subjects> 구문을 사용하는 것으로 해결했습니다.)
 
