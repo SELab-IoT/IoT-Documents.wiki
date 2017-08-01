@@ -48,7 +48,7 @@ AttributeFinderModule에서 설명하기 다소 난감한 문제들(e.g. 복수�
 config.xml을 통해 PolicyFinderModule이나 AttributeFinderModule 등을 지정하고 정책 조합 알고리즘을 지정할 수 있습니다.  
 또한, pdp 이름을 지정하는 것으로 하나의 config.xml을 통해 여러 pdp의 설정을 지정할 수 있습니다.  
 이러한 config.xml을 reload하는 방법으로 정책을 편집후에 reload하여 적용시킬 수 있습니다.
-다만 고려할점은 config.xml을 동적으로 편집할 수 없으며, 모듈이나 디렉토리 등을 지정하는 경로가 절대경로라는 점입니다.  
+다만 고려할점은 config.xml을 동적으로 편집할 수 없습니다. 
 
 > 고찰 4. Platform Server의 필요성에 관해..(별논)
 정책 편집기에서 정책 작성자가 정책을 작성하기 위해서는 어떤 PEP 혹은 엔티티가 플랫폼상에 존재하는지 파악할 필요가 있습니다.  
