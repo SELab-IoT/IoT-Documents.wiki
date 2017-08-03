@@ -5,7 +5,7 @@
 + policyFinderModule 속성에는 정책 파일 및 디렉토리를 지정할 수 있다.
 + combiningAlgFactory 속성에는 정책들의 결과를 조합하는 알고리즘을 지정할 수 있다.
 # 2. 정책 및 XACML Request 작성
-정책 안에서 하나의 attribute가 여러개의 role로 작동해야하는 경우 anyOf, allOf 속성과 같은 match 방법으로는 attributeFinderModule 없이 작동하기 어려웠다. 이를 해결하기 위해 anyOf, allOf 속성 대신 Subject로 attribute를 묶어줌으로써 Request에서 여러 attribute를 Subject로 보냈을 때 여러개의 role로 작동할 수 있도록 하였다.  
+> 정책 안에서 하나의 attribute가 여러개의 role로 작동해야하는 경우 anyOf, allOf 속성과 같은 match 방법으로는 attributeFinderModule 없이 작동하기 어려웠다. 이를 해결하기 위해 anyOf, allOf 속성 대신 Subject로 attribute를 묶어줌으로써 Request에서 여러 attribute를 Subject로 보냈을 때 여러개의 role로 작동할 수 있도록 하였다.  
 ![evaluate request](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/evaluate_request.png?raw=true)
 
 
