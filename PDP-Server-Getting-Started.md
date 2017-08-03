@@ -7,7 +7,5 @@
 # 2. 정책 및 XACML Request 작성
 > 정책 안에서 하나의 attribute가 여러개의 role로 작동해야하는 경우 anyOf, allOf 속성과 같은 match 방법으로는 attributeFinderModule 없이 작동하기 어려웠다.  
 이를 해결하기 위해 anyOf, allOf 속성 대신 Subject로 attribute를 묶어줌으로써 Request에서 여러 attribute를 Subject로 보냈을 때 여러개의 role로 작동할 수 있도록 하였다.  
-![evaluate request](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/evaluate_request.png?raw=true)
-
-
-# 3. PDP 서버 구동 및 정책 평가 요청
+![sample policy](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/conflict-family-policy.png?raw=true)
+![sample evaluate request](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/evaluate_request.png?raw=true)
