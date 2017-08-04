@@ -11,10 +11,10 @@
 
 #### Import Project
 ##### 1. 프로젝트를 Maven 프로젝트로 선택하여 Import를 한다.
-<kbd>![Import project](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/import.png)</kbd>
+<kbd>![Import project](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/import/pdp_intellij1.png)</kbd>
 
 ##### 2. Auto import를 체크한 후 import를 완료한다.
-<kbd>![Import project](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/import2.png)</kbd>
+<kbd>![Import project](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/import/pdp_intellij2.png)</kbd>
 
 ### 2. For Eclipse
 TBA
