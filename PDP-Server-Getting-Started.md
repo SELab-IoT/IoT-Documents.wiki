@@ -1,15 +1,22 @@
 # PDP 개발 환경 설정
 
-## 1. IntelliJ
+## 1. Pulling GitHub Repository
+>`1. git init  `  
+`2. git remote add origin https://github.com/SELab-IoT/IoT-PDPServer.git  `  
+`3. git pull origin master`
 
-### Import Project
-#### 1. 프로젝트를 Maven 프로젝트로 선택하여 Import를 한다.
+## 2. Project Import
+
+### 1. For IntelliJ
+
+#### Import Project
+##### 1. 프로젝트를 Maven 프로젝트로 선택하여 Import를 한다.
 <kbd>![Import project](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/import.png)</kbd>
 
-#### 2. Auto import를 체크한 후 import를 완료한다.
+##### 2. Auto import를 체크한 후 import를 완료한다.
 <kbd>![Import project](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/import2.png)</kbd>
 
-## 2. Eclipse
+### 2. For Eclipse
 TBA
 
 # 필수 숙지사항
