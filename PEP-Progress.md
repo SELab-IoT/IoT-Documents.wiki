@@ -9,25 +9,35 @@
 > 2. 라즈베리파이의 OS인 라즈비안OS 다운로드  
 > * [라즈비안OS download](http://www.raspberrypi.org/downloads/raspbian)  
 > 3. SD카드에 OS이미지를 씌울 rufus 혹은 win32diskimager 다운로드(다른 프로그램 사용해도 무방함)  
+>  rufus를 사용하여 SD카드에 os를 설치한다. 설정은 아래의 그림을 따른다.  
+> ![rufus](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/use%20rufus.PNG?raw=true)  
+>  SD카드에 설치가 완료되면 아래의 그림과 같은 상태가 된다. (용량이 작다고 실패한것은 아님)
 > ![ImageComplte](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/image%20complete.PNG?raw=true)
 > * [rufus download](https://rufus.akeo.ie/)  
 > * [win32diskimager download](https://sourceforge.net/projects/win32diskimager/)
+> * [라즈베리기본설정](http://kkokkal.tistory.com/1288) : 라즈베리 기본설정에 대한 블로그
 
 ***
 
 #### 1-2. 외부 접속을 위한 라즈베리파이 환경 설정
 > 1. SSH 접속 설정  
-> 2. IP 설정  
+> 터미널에서 sudo raspi-config 명령어를 입력하여 라즈베리파이 설정화면으로 이동  
+> 외부 터미널 접속을 위한 SSH 설정 및 원격 화면제어를 위해 VNC 설을 Enable로 설정  
+> ![SSHVNC](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/sshvncsetting.png?raw=true)
+> 2. IP 확인 및 설정  
+> ip 확인 - 터미널에서 ifconfig 명령어 입력으로 확인  
+> 외부접속을 위해 고정ip로 설정하는 것을 추천  
+> * [고정ip설정](http://www.rasplay.org/?p=1516) - 고정ip설정 블로그 글
 > 3. PUTTY 접속
-> 4. Windows 원격접속 환경 설정
+> 4. Windows 원격접속
 
 ***
 
 #### 1-3. 웹서버 구축 APACHE + MySQL + PHP)
 > 권한 설정 귀찮으니 터미널에서 sudo su 슈퍼유저로 진행
 > 1. 아파치 서버 설치  
->    apt-get install apache2 설치 후 http://localhost 로 실행되는지 확인
-> 2. MySQL 설치
+>    apt-get install apache2 설치 후 http://localhost 로 실행되는지 확인  
+> 2. MySQL 설치  
 >    apt-get install mysql-server mysql-client  
 > 3. PHP 설치  
 >    apt-get install php5-common php5 libapache2-mod-php5  
