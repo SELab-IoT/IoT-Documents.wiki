@@ -29,7 +29,16 @@
 > 외부접속을 위해 고정ip로 설정하는 것을 추천  
 > * [고정ip설정](http://www.rasplay.org/?p=1516) - 고정ip설정 블로그 글
 > 3. PUTTY 접속
-> 4. Windows 원격접속
+> 4. Windows 원격접속  
+> 원격제어를 위해서는 realvnc 프로그램을 삭제해야 사용이 가능 - **sudo apt-get purge realvnc-vnc-server** 후 y눌려서 삭제  
+> **sudo apt-get update** 후 **sudo apt-get instal xrdp**  
+![remote](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/window%20remote.PNG?raw=true)  
+>  
+![remote1](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote1.PNG?raw=true)  
+> 원격접속  
+![remote2](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote2.PNG?raw=true)  
+> 원격접속 완료 시 화면  
+![remote3](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote3.PNG?raw=true)  
 
 ***
 
