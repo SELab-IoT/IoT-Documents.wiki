@@ -27,18 +27,19 @@
 > 2. IP 확인 및 설정  
 > ip 확인 - 터미널에서 ifconfig 명령어 입력으로 확인  
 > 외부접속을 위해 고정ip로 설정하는 것을 추천  
-> * [고정ip설정](http://www.rasplay.org/?p=1516) - 고정ip설정 블로그 글
-> 3. PUTTY 접속
+> *[고정ip설정](http://www.rasplay.org/?p=1516) - 고정ip설정 블로그 글
+> 3. PUTTY 접속  
+> PUTT실행 후 port80 ip를 입력후 접속 - 별도의 변경이 없었다면 **ID : pi / Password : raspberry**  
+> *[PUTTY접속](http://blog.naver.com/elepartsblog/221046153806)  
 > 4. Windows 원격접속  
 > 원격제어를 위해서는 realvnc 프로그램을 삭제해야 사용이 가능 - **sudo apt-get purge realvnc-vnc-server** 후 y눌려서 삭제  
 > **sudo apt-get update** 후 **sudo apt-get instal xrdp**  
-![remote](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/window%20remote.PNG?raw=true)  
->  
-![remote1](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote1.PNG?raw=true)  
-> 원격접속  
-![remote2](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote2.PNG?raw=true)  
-> 원격접속 완료 시 화면  
-![remote3](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote3.PNG?raw=true)  
+> Window에서 접속하는 과정 (시작메뉴에서 원격으로 검색만 해도 결과에 나옴)
+> ![remote](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/window%20remote.PNG?raw=true)  
+> ![remote1](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote1.PNG?raw=true)   
+> ![remote2](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote2.PNG?raw=true)  
+> ![remote3](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote3.PNG?raw=true)  
+> * [설정 블로그 글](http://blog.naver.com/PostView.nhn?blogId=elepartsblog&logNo=221048055360&parentCategoryNo=&categoryNo=34&viewDate=&isShowPopularPosts=false&from=postView)  
 
 ***
 
