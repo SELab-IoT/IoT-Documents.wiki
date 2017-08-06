@@ -21,7 +21,7 @@
 
 #### 1-2. 외부 접속을 위한 라즈베리파이 환경 설정
 > 1. SSH 접속 설정  
-> 터미널에서 sudo raspi-config 명령어를 입력하여 라즈베리파이 설정화면으로 이동  
+> 터미널에서 **sudo raspi-config** 명령어를 입력하여 라즈베리파이 설정화면으로 이동  
 > 외부 터미널 접속을 위한 SSH 설정 및 원격 화면제어를 위해 VNC 설을 Enable로 설정  
 > ![SSHVNC](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/sshvncsetting.png?raw=true)
 > 2. IP 확인 및 설정  
@@ -36,13 +36,17 @@
 #### 1-3. 웹서버 구축 APACHE + MySQL + PHP)
 > 권한 설정 귀찮으니 터미널에서 sudo su 슈퍼유저로 진행
 > 1. 아파치 서버 설치  
->    apt-get install apache2 설치 후 http://localhost 로 실행되는지 확인  
+>    **apt-get install apache2** 설치 후 http://localhost 로 실행되는지 확인  
 > 2. MySQL 설치  
->    apt-get install mysql-server mysql-client  
+>    **apt-get install mysql-server mysql-client**  
 > 3. PHP 설치  
->    apt-get install php5-common php5 libapache2-mod-php5  
->    apt-get install phpmyadmin
-
+>    **apt-get install php5-common php5 libapache2-mod-php5** / **apt-get install phpmyadmin**  
+>    phpinfo 와 phpmyadmin 확인 **sudo vim/var/www/phpinfo.php** 로 php의 정보 확인 가능  
+>    (아파치 서버는 var/www/ 경로 아래에 파일을 저장해야한다)
+>![phpinfocode](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/phpinfocode.png?raw=true)  
+>![phpinfo](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/phpinfo.png?raw=true)  
+>![phpmyadmin](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/phpmyadmin.png?raw=true)
+>*[서버환경설정](http://www.rasplay.org/?p=72
 ***
 
 #### 1-4. 디바이스 조정을 위한 GPIO 설정 (추후 업데이트)
