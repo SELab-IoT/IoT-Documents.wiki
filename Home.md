@@ -12,8 +12,7 @@
 
 ## 4. Getting Started
 ### PDP Develop
-* [For IntelliJ](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Getting-Started#1-intellij)
-* [For Eclipse](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Getting-Started#2-eclipse)
+* [PDP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Server-Getting-Started)
 
 ### PEP Develop
 > TBA
