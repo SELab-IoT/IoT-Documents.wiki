@@ -42,4 +42,6 @@ TBA
 <kbd>![postman-request](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/postman-request.png?raw=true)
 
 ### 2. body와 pepId가 있을 경우 PDPInterface의 evaluate를 실행한다.
+<kbd>![pdpserver-evaluate](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/pdpserver-evaluate.png?raw=true)
+
 ### 3. pepId를 이용하여 PDPConfigName을 가져오고 PDPConfigName을 이용하여 설정파일 중 특정 PDP에 대한 설정으로 PDP 객체를 생성한 뒤 정책을 평가한다.
