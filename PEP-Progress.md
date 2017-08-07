@@ -35,10 +35,10 @@
 > 원격제어를 위해서는 realvnc 프로그램을 삭제해야 사용이 가능 - **sudo apt-get purge realvnc-vnc-server** 후 y눌려서 삭제  
 > **sudo apt-get update** 후 **sudo apt-get instal xrdp**  
 > Window에서 접속하는 과정 (시작메뉴에서 원격으로 검색만 해도 결과에 나옴)
-> <kbd>![remote](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/window%20remote.PNG?raw=true)    
-> <kbd>![remote1](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote1.PNG?raw=true)  
-> <kbd>![remote2](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote2.PNG?raw=true)  
-> <kbd>![remote3](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote3.PNG?raw=true)  
+<kbd>![remote](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/window%20remote.PNG?raw=true)    
+<kbd>![remote1](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote1.PNG?raw=true)  
+<kbd>![remote2](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote2.PNG?raw=true)  
+<kbd>![remote3](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote3.PNG?raw=true)  
 > * [설정 블로그 글](http://blog.naver.com/PostView.nhn?blogId=elepartsblog&logNo=221048055360&parentCategoryNo=&categoryNo=34&viewDate=&isShowPopularPosts=false&from=postView)  
 
 ***
