@@ -58,3 +58,15 @@ config.xml을 통해 PolicyFinderModule이나 AttributeFinderModule 등을 지�
 결국, PEP와 PEP의 엔티티를 관리하는(더 나아가 플랫폼 전체를 관리하는) 플랫폼 서버가 필요할 수 있습니다.
 PAP(Policy Editor) 및 플랫폼 서버의 개발에 대해서는 차후 논의할 필요가 있습니다.
 
+## ~ 8/7: 기존 Issue 해결
+> 기존의 XACML 정책 및 Request에서는 AttributeFinderModule이 없으면 son attribute에 대해 family attribute를 추가하는 것이 불가능 하여 AttributeFinderModule이 필수적인 것처럼 보였습니다.
+
+> 고찰 1. AttributeFinderModule의 제거
+기존의 문제점을 해결하기 위해 Subject를 사용하였습니다. 하지만 Subject는 특별한 문법이 아닌 의미상 묶어두는 것에 불과하다는 것을 알게 되어 Subject를 이용하지 않고 사용해보았습니다. Request에서 Category와 AttributeId가 같은 attribute를 여러개 보내는 것이 가능하며 이렇게 하면 정책 평가시 제대로 작동함을 확인하였습니다. 따라서 AttributeFinderModule를 사용하지 않고, Subject라는 특별한 속성을 사용하지 않아도 됨을 확인하였습니다. 하지만 request에 attribute가 잘못 작성된 경우 문제가 발생하였습니다. 해당 문제에 대해선 고찰 2를 통해 얘기해보겠습니다.
+
+> 고찰 2. 기존 샘플 정책에 관해..
+기존의 정책의 경우 family가 아니면서 son인 경우(ex: amily, son) conflict-son-policy에는 son attribute가 있기 때문에 평가 요청이 들어가 나머지 attribute가 조건에 맞으면 Permit을 반환하지만, conflict-family-policy에는 amily이기 때문에 Target에서 벗어나 평가 요청이 들어가지 않습니다. 따라서 의도대로라면 Deny(family가 아니기 때문에)가 되어야하지만 Permit이 반환됩니다. 이러한 경우에 대해 반드시 평가가 요청되어야하는 경우(son-policy는 son일 경우 작동하면 되지만 family-policy는 모든 경우에 작동하여 family인지 판단 필요) Target이 아니라 Condition을 이용하여 검사하도록 하여 문제를 해결하도록 하였습니다.
+
+> 앞으로 생각해보아야할 내용
+1. pepId를 어떻게 지정할 것인지(mac address, 기타 identifier 등)
+2. pepId와 PDPConfigName을 어떻게 연결할 것인지
