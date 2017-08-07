@@ -29,7 +29,7 @@ TBA
     + combiningAlgFactory 속성에는 정책들의 결과를 조합하는 알고리즘을 지정할 수 있다.
 
 ## 2. 정책 및 XACML Request 작성
-+ attributeFinderModule의 사용 없이 Request에서 subject에 해당하는 attribute를 여러개 보낼 수 있다.
++ attributeFinderModule의 사용 없이 Request에서 category와 attributeId가 같은 attribute를 여러개 보낼 수 있다.
 + family에 대한 정책과 son에 대한 정책에서 family에 대해 NA일 경우 Deny를 반환하도록 하기 위해 deny-unless-permit를 사용하고 정책 평가에는 항상 진입을 해야하기 때문에 Target에 해당되었던 family에 대한 부분을 Condition을 사용하였다.
 
 ### 1. conflict-family-policy.xml  
@@ -39,5 +39,5 @@ TBA
 
 ## 3. 정책 평가 요청
 ### 1. /evaluate 로 request body에 json 타입으로 request를 보낸다.
-### 2. request와 pepId가 있을 경우 PDPInterface의 evaluate를 실행한다.
+### 2. body와 pepId가 있을 경우 PDPInterface의 evaluate를 실행한다.
 ### 3. pepId를 이용하여 PDPConfigName을 가져오고 PDPConfigName을 이용하여 설정파일 중 특정 PDP에 대한 설정으로 PDP 객체를 생성한 뒤 정책을 평가한다.
