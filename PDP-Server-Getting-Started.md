@@ -35,7 +35,7 @@ TBA
 
 ### 1. conflict-family-policy.xml  
 <kbd>![sample policy](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/conflict-family-policy.png?raw=true)</kbd>
-### 2. HTTP Request  
+### 2. HTTP Request (/resources/request/example-request 참조)
 <kbd>![sample evaluate request](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/evaluate_request.png?raw=true)</kbd>
 
 ## 3. 정책 평가 요청
