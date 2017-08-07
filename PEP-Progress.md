@@ -11,8 +11,10 @@
 > 3. SD카드에 OS이미지를 씌울 rufus 혹은 win32diskimager 다운로드(다른 프로그램 사용해도 무방함)  
 >  rufus를 사용하여 SD카드에 os를 설치한다. 설정은 아래의 그림을 따른다.  
 > <kbd>![rufus](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/use%20rufus.PNG?raw=true)  
+
 >  SD카드에 설치가 완료되면 아래의 그림과 같은 상태가 된다. (용량이 작다고 실패한것은 아님)
-> <kbd>![ImageComplte](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/image%20complete.PNG?raw=true)
+> <kbd>![ImageComplte](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/image%20complete.PNG?raw=true)  
+
 > * [rufus download](https://rufus.akeo.ie/)  
 > * [win32diskimager download](https://sourceforge.net/projects/win32diskimager/)
 > * [라즈베리기본설정](http://kkokkal.tistory.com/1288) : 라즈베리 기본설정에 대한 블로그
@@ -34,11 +36,15 @@
 > 4. Windows 원격접속  
 > 원격제어를 위해서는 realvnc 프로그램을 삭제해야 사용이 가능 - **sudo apt-get purge realvnc-vnc-server** 후 y눌려서 삭제  
 > **sudo apt-get update** 후 **sudo apt-get instal xrdp**  
-> Window에서 접속하는 과정 (시작메뉴에서 원격으로 검색만 해도 결과에 나옴)
-<kbd>![remote](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/window%20remote.PNG?raw=true)    
-<kbd>![remote1](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote1.PNG?raw=true)  
-<kbd>![remote2](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote2.PNG?raw=true)  
-<kbd>![remote3](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote3.PNG?raw=true)  
+> Window에서 접속하는 과정 (시작메뉴에서 원격으로 검색만 해도 결과에 나옴)  
+> <kbd>![remote](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/window%20remote.PNG?raw=true)  
+
+> <kbd>![remote1](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote1.PNG?raw=true)  
+
+> <kbd>![remote2](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote2.PNG?raw=true)  
+
+> <kbd>![remote3](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/remote3.PNG?raw=true)  
+
 > * [설정 블로그 글](http://blog.naver.com/PostView.nhn?blogId=elepartsblog&logNo=221048055360&parentCategoryNo=&categoryNo=34&viewDate=&isShowPopularPosts=false&from=postView)  
 
 ***
@@ -54,8 +60,11 @@
 >    phpinfo 와 phpmyadmin 확인 **sudo vim/var/www/phpinfo.php** 로 php의 정보 확인 가능  
 >    (아파치 서버는 var/www/ 경로 아래에 파일을 저장해야한다)
 > <kbd>![phpinfocode](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/phpinfocode.png?raw=true)  
+
 > <kbd>![phpinfo](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/phpinfo.png?raw=true)   
+
 > <kbd>![phpmyadmin](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/PEP%20Wiki/phpmyadmin.png?raw=true)  
+
 >*[서버환경설정](http://www.rasplay.org/?p=72
 ***
 
