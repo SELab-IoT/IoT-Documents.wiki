@@ -29,10 +29,8 @@ TBA
     + combiningAlgFactory 속성에는 정책들의 결과를 조합하는 알고리즘을 지정할 수 있다.
 
 ## 2. 정책 및 XACML Request 작성
-** 굳이 subject가 아니더라도 XACML 정책을 적절하게 작성하는 것으로 해결가능함 **  
-** 이 부분 설명이 8/3일 이전 버전의 설명임 - 현재는 굳이 subject로 작성할 필요가 없음을 확인함.**  
-+ 정책 안에서 하나의 속성이 다중 값을 가지는 경우(**e.g. role: family, father**) anyOf, allOf 속성과 같은 match 방법으로는 attributeFinderModule 없이 작동하기 어려웠다.  
-+ 이를 해결하기 위해 anyOf, allOf 속성 대신 Subject로 attribute를 묶어줌으로써 Request에서 여러 attribute를 Subject로 보냈을 때 여러개의 role로 작동할 수 있도록 하였다.  
++ attributeFinderModule의 사용 없이 Request에서 subject에 해당하는 attribute를 여러개 보낼 수 있다.
++ family에 대한 정책과 son에 대한 정책에서 family에 대해 NA일 경우 Deny를 반환하도록 하기 위해 deny-unless-permit를 사용하고 정책 평가에는 항상 진입을 해야하기 때문에 Target에 해당되었던 family에 대한 부분을 Condition을 사용하였다.
 
 ### 1. conflict-family-policy.xml  
 <kbd>![sample policy](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/conflict-family-policy.png?raw=true)</kbd>
