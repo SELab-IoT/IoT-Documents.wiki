@@ -68,5 +68,5 @@ PAP(Policy Editor) 및 플랫폼 서버의 개발에 대해서는 차후 논의�
 기존의 정책의 경우 family가 아니면서 son인 경우(ex: amily, son) conflict-son-policy에는 son attribute가 있기 때문에 평가 요청이 들어가 나머지 attribute가 조건에 맞으면 Permit을 반환하지만, conflict-family-policy에는 amily이기 때문에 Target에서 벗어나 평가 요청이 들어가지 않습니다. 따라서 의도대로라면 Deny(family가 아니기 때문에)가 되어야하지만 Permit이 반환됩니다. 이러한 경우에 대해 반드시 평가가 요청되어야하는 경우(son-policy는 son일 경우 작동하면 되지만 family-policy는 모든 경우에 작동하여 family인지 판단 필요) Target이 아니라 Condition을 이용하여 검사하도록 하여 문제를 해결하도록 하였습니다.
 
 > 앞으로 생각해보아야할 내용
- 1. pepId를 어떻게 지정할 것인지(mac address, 기타 identifier 등)
- 2. pepId와 PDPConfigName을 어떻게 연결할 것인지
+* pepId를 어떻게 지정할 것인지(mac address, 기타 identifier 등)
+* pepId와 PDPConfigName을 어떻게 연결할 것인지
