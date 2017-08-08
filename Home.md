@@ -15,12 +15,12 @@
 * [PDP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Server-Getting-Started)
 
 ### PEP Develop
-> TBA
+* [PEP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PEP-Progress)
 
 ### PAP Develop
 > TBA
 
 ## 5. Progress
-* [PDP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Progress)
-* [PEP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PEP-Progress)
-* [PAP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PAP-Progress) (TBA)
+* [PDP](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Progress)
+* [PEP](https://github.com/SELab-IoT/IoT-Documents/wiki/PEP-Progress) (TBA)
+* [PAP](https://github.com/SELab-IoT/IoT-Documents/wiki/PAP-Progress) (TBA)
