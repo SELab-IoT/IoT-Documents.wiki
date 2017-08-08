@@ -15,7 +15,7 @@
 * [PDP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Server-Getting-Started)
 
 ### PEP Develop
-* [PEP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PEP-Progress)
+* [PEP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PEP-Getting-Started)
 
 ### PAP Develop
 > TBA
