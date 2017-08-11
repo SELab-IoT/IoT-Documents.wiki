@@ -70,3 +70,12 @@ PAP(Policy Editor) 및 플랫폼 서버의 개발에 대해서는 차후 논의�
 <kbd>![family-before](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/progress/family-policy-before.png?raw=true)
 * 변경 policy
 <kbd>![family-after](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/progress/family-policy-after.png?raw=true)
+
+## ~ 8/8: 데이터베이스를 이용한 PEPId <-> PDP Name 맵핑
+> PEP Id를 PDP Name으로 변경할 때 데이터베이스를 사용하여 구현하였습니다.
+> ![pdp table](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/progress/pdp%20table.png?raw=true)
+
+> ![pep table](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/progress/pep%20table.png?raw=true)
+
+> 고찰 1. PEPId <-> PDP Name 맵핑에 대해
+PEP id를 PDP Name으로 바로 사용할 수 있지 않을까 생각해보았습니다. 현재는 PEP id를 그냥 pep1,pep2이런식으로 지정한다고 가정하였습니다. 이 때 만약 PEP가 여러 PDP 객체에게 평가 요청을 보내는 경우(동시에 여러 PDP) pep1을 가지고 PDP Name을 검색했을 때 평가 요청을 해야하는 PDP객체가 2개 이상이기 때문에 PEP id을 PDP Name으로 사용할 수 없습니다. 하지만 만약 PEP가 항상 PDP객체 하나에게 평가 요청을 보내는 경우(1:1 관계) PEP id을 PDP Name으로 사용해도 무방하다고 생각했습니다. 다만 PEP id가 mac address같은 경우 PDP Name으로 사용할 수 없다고 생각되어지기 때문에 먼저 PEP id를 무엇으로 할지에 대한 결정이 우선시 되어야할 것같습니다.
