@@ -44,9 +44,9 @@ AttributeFinderModule에서 설명하기 다소 난감한 문제들(e.g. 복수�
 다행히 정책과 XACML 리퀘스트를 적절하게 작성하는 것으로 AttributeFinderModule을 별도로 구현하지 않고 해결할 수 있었습니다.  
 (리퀘스트와 정책의 Category 및 Attribute Id를 일치시키고, <Subjects> 구문을 사용하는 것으로 해결했습니다.)
 
-> 고찰 3. config.xml에 관해..
-config.xml을 통해 PolicyFinderModule이나 AttributeFinderModule 등을 지정하고 정책 조합 알고리즘을 지정할 수 있습니다.  
-또한, pdp 이름을 지정하는 것으로 하나의 config.xml을 통해 여러 pdp의 설정을 지정할 수 있습니다.  
+> 고찰 3. config.xml에 관해..  
+![config 파일](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/progress/config.png?raw=true)  
+config.xml에 pdp 속성으로 pdp 객체를 생성할 때 사용할 policyFinderModule, AttributeFinderModule, 정책 조합 알고리즘, Function등을 지정할 수 있습니다. 이러한 pdp 속성 여러개를 사용하는 것으로 여러 pdp에 대한 설정을 지정할 수 있습니다.
 이러한 config.xml을 reload하는 방법으로 정책을 편집후에 reload하여 적용시킬 수 있습니다.
 다만 고려할점은 config.xml 파일을 편집 중 reload를 하는 경우 문제가 생길 수 있기 때문에 편집 시에 lock을 걸 필요가 있습니다.  
 다만 PAP에서 config.xml 파일을 직접 편집하는 경우가 없을 듯하여 큰 문제가 생기지 않을 것이라 생각됩니다.  
@@ -70,6 +70,3 @@ PAP(Policy Editor) 및 플랫폼 서버의 개발에 대해서는 차후 논의�
 <kbd>![family-before](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/progress/family-policy-before.png?raw=true)
 * 변경 policy
 <kbd>![family-after](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/progress/family-policy-after.png?raw=true)
-> 앞으로 생각해보아야할 내용
-* pepId를 어떻게 지정할 것인지(mac address, 기타 identifier 등)
-* pepId와 PDPConfigName을 어떻게 연결할 것인지
