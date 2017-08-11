@@ -71,7 +71,7 @@ PAP(Policy Editor) 및 플랫폼 서버의 개발에 대해서는 차후 논의�
 * 변경 policy
 <kbd>![family-after](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/progress/family-policy-after.png?raw=true)
 
-## ~ 8/8: 데이터베이스를 이용한 PEPId <-> PDP Name 맵핑
+## 8/7 ~ 8/8 (투자 시간: 3~4시간): 데이터베이스를 이용한 PEPId <-> PDP Name 맵핑
 > PEP Id를 PDP Name으로 변경할 때 데이터베이스를 사용하여 구현하였습니다.
 > ![pdp table](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/pdp%20server/progress/pdp%20table.png?raw=true)
 
