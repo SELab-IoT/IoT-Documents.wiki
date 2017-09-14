@@ -26,4 +26,4 @@
 * [PDP](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Progress)
 * [PEP](https://github.com/SELab-IoT/IoT-Documents/wiki/PEP-Progress) (TBA)
 * [PAP](https://github.com/SELab-IoT/IoT-Documents/wiki/PAP-Progress) (TBA)
-* [Platform Manager)(https://github.com/SELab-IoT/IoT-Documents/wiki/Platform-Manager-Progress)
+* [Platform Manager](https://github.com/SELab-IoT/IoT-Documents/wiki/Platform-Manager-Progress)
