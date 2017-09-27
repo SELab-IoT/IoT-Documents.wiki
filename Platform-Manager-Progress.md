@@ -1,7 +1,7 @@
 # Platform Manager
 > platform manager 개발 progress입니다.
 
-## ~ 09/14
+## ~ 09/27
 > platform manager의 설계를 작성하였습니다.
 ### PEP 등록
 <kbd>![pep등록](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/pep%EB%93%B1%EB%A1%9D.png?raw=true)
