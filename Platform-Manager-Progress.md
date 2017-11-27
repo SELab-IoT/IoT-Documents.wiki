@@ -65,37 +65,3 @@
 ### 기능
 1. pdp evaluate
 > pep의 id를 이용해 pep가 이용하는 PDP 아름을 찾아낸다. PDP 이름을 이용해 PDP 객체를 찾아내며 PDP 객체에 평가 요청을 하게 된다. 이 때 아직 XACMLConverter가 사용되고 있지 않으며 단순하게 들어온 요청을 PDP에 전달하는 역할만 하고 있다. 추후에 XACML 변환기능을 추가하여 PEP의 변환 역할을 수행할 수 있도록 해야한다.
-## Platform Manager 구현
-1. PDP Engine (balana)
-> PDP Engine은 기존의 PDP Server에서 사용한 balana 엔진을 그대로 사용하였다. 새로운 PDP Engine을 찾는 것보단 기존의 공부했던 Engine을 사용하는 것이 합리적이라고 판단하였다.
-2. Spring boot
-> 웹서버를 구현해야하기 때문에 웹 프레임워크를 사용해야 했다. balana 엔진이 자바로 구현되어 있는 점에서 같은 자바로 구현할 경우 구현 난이도가 낮아질 것이라고 판단하였다. 따라서 Java 웹 프레임워크 중 사이즈가 크고 활발하게 사용되고 있는 Spring을 선택하게 되었고, XML을 이용해서 하는 설정을 자바로 설정할 수 있도록 해주는 Spring boot를 사용하기로 하였다.
-3. JPA repository
-> JPA는 자바에서 사용되는 ORM들의 표준 인터페이스를 정의한 것이다. JPA 표준 인터페이스 덕분에 자바에서는 하나의 인터페이스를 통해 여러 ORM을 사용할 수 있다. 대표적인 JPA 구현체로는 하이버네이트, EclipseLink, OpenJPA 등이 있다. 이 중 가장 많이 쓰이기 때문에 사실상 표준과도 같은 Spring Data JPA를 사용하기로 하였다. Spring Data JPA에서는 메서드의 이름을 문법에 맞게 정의함으로써 별도의 쿼리문을 작성하지 않아도 메서드 이름으로 쿼리를 생성할 수 있다. JPA에서 지원하는 쿼리 생성 문법은 다음과 같다.
-
-| Keyword |	Sample | JPQL snippet |
-|:--------|:--------|:--------|
-| And |	findByLastnameAndFirstname | … where x.lastname = ?1 and x.firstname = ?2 |
-| Or | findByLastnameOrFirstname | … where x.lastname = ?1 or x.firstname = ?2 |
-| Is,Equals | findByFirstname,findByFirstnameIs,findByFirstnameEquals | … where x.firstname = 1? |
-| Between | findByStartDateBetween | … where x.startDate between 1? and ?2 |
-| LessThan | findByAgeLessThan | … where x.age < ?1 |
-| LessThanEqual | findByAgeLessThanEqual | … where x.age <= ?1 |
-| GreaterThan | findByAgeGreaterThan | … where x.age > ?1 |
-| GreaterThanEqual | findByAgeGreaterThanEqual | … where x.age >= ?1 |
-| After | findByStartDateAfter | … where x.startDate > ?1 |
-| Before | findByStartDateBefore | … where x.startDate < ?1 |
-| IsNull | findByAgeIsNull | … where x.age is null |
-| IsNotNull,NotNull | findByAge(Is)NotNull | … where x.age not null |
-| Like | findByFirstnameLike | … where x.firstname like ?1 |
-| NotLike | findByFirstnameNotLike | … where x.firstname not like ?1
-| StartingWith | findByFirstnameStartingWith | … where x.firstname like ?1 (parameter bound with appended %) |
-| EndingWith | findByFirstnameEndingWith | … where x.firstname like ?1 (parameter bound with prepended %) |
-| Containing | findByFirstnameContaining | … where x.firstname like ?1 (parameter bound wrapped in %) |
-| OrderBy | findByAgeOrderByLastnameDesc | … where x.age = ?1 order by x.lastname desc |
-| Not | findByLastnameNot | … where x.lastname <> ?1 |
-| In | findByAgeIn(Collection<Age> ages) | … where x.age in ?1 |
-| NotIn | findByAgeNotIn(Collection<Age> age) | … where x.age not in ?1 |
-| True | findByActiveTrue() | … where x.active = true |
-| False | findByActiveFalse() | … where x.active = false |
-| IgnoreCase | findByFirstnameIgnoreCase | … where UPPER(x.firstame) = UPPER(?1) |
