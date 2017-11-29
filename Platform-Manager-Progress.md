@@ -65,3 +65,11 @@
 ### 기능
 1. pdp evaluate
 > pep의 id를 이용해 pep가 이용하는 PDP 아름을 찾아낸다. PDP 이름을 이용해 PDP 객체를 찾아내며 PDP 객체에 평가 요청을 하게 된다. 이 때 아직 XACMLConverter가 사용되고 있지 않으며 단순하게 들어온 요청을 PDP에 전달하는 역할만 하고 있다. 추후에 XACML 변환기능을 추가하여 PEP의 변환 역할을 수행할 수 있도록 해야한다.
+2. XACML request 변환
+> XACML 형태로 변환하기 위해 특정 PolicySet 혹은 Policy 집합이 사용하는 리소스의 id, category등을 가지고 있어야한다. 따라서 데이터베이스로는 Attribute, Category, DataType등이 있고 또한 PEP와 Policy에 대한 정보도 필요하기 때문에 PEP와 Policy 역시 있어야 한다. 해당 정보를 가지고 Json형태로 들어오는 요청을 XACML Request로 변환하는 역할을 하고 있다.
+3. PDP reload
+> 추후 개발 예정인 PAP에서 정책을 수정할 경우 그 정책을 로드할 PDP를 다시 불러오는 기능이다. balana의 라이브러리 지원의 한계로 PDP 객체가 동적으로 정책을 불러오지 못하기 때문에 PDP 객체를 새롭게 만드는 역할을 한다.
+
+## 한계
+1. 표준과의 차이
+> XACML을 사용하는 oneM2M에서 제안하는 보안 가이드라인에서는 PDP가 접근 제어 결정에 필요한 접근 제어 정책을 PRP에게 요청하게 되는데 이 요청은 oneM2M에서 "<accessControlPolicy>"로 표현이 된다.
