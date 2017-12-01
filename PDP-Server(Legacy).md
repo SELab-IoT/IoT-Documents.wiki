@@ -1,14 +1,16 @@
 # PDP Server(Legacy)
 ## Objective
-### 1. What is PDP Server?
-> 설명
-### 2. Why is this necessary?
-> 설명
+### What is PDP(Policy Decision Point) Server?
+> 클라이언트로부터 **XACML 요청**을 받아 **XACML 정책에 따라 평가**하고 **XACML 정책 평가 결과를 반환**하는 **HTTP 서버**이다.
 ## Technology Used
-### 1. 사용기술 1
-> 설명
-### 2. 사용기술 2
-> 설명
+### 1. XACML(eXtensible Access Control Markup Language)
+> 접근 제어를 위한 OASIS 표준의 정책 언어로써, 접근 요청(XACML Request), 아키텍처(PEP, PDP, PAP, PRP, PIP), 정책(Policy), 정책 평가 결과(XACML Response)를 명세한다.
+### 2. Balana PDP Engine
+> WSO2에서 XACML 명세에 따라 구현한 오픈소스 정책 평가 엔진이다. 
+본 프로젝트의 PDP Server에서는 코어만을 별도로 라이브러리화 하여 사용한다.
+### 3. Java HTTP Server
+> 클라이언트에게 HTTP API를 제공하기 위해 HTTPServer 클래스를 사용한다.
+현 시점(12/01)
 ## Design
 ### 1. Architecture Diagram
 ![alttext](imageurl)
