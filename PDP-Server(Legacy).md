@@ -10,7 +10,6 @@
 본 프로젝트의 PDP Server에서는 코어만을 별도로 라이브러리화 하여 사용한다.
 ### 3. Java HTTP Server
 > 클라이언트에게 HTTP API를 제공하기 위해 HTTPServer 클래스를 사용한다.
-현 시점(12/01)
 ## Design
 ### 1. Architecture Diagram
 ![alttext](imageurl)
