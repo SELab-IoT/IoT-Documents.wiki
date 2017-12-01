@@ -54,6 +54,15 @@
 | False | findByActiveFalse() | … where x.active = false |
 | IgnoreCase | findByFirstnameIgnoreCase | … where UPPER(x.firstame) = UPPER(?1) |
 
+## 요구사항 및 설계?
+> 플랫폼 매니저는 전체적으로 4가지의 큰 기능을 가지고 있다.
+1. PEP 등록
+> PEP가 플랫폼 안에서 정책 평가를 요청하고 서비스를 제공하기 위해선 먼저 플랫폼에 등록될 필요가 있다.
+2. Device 등록
+> 플랫폼 매니저는 사용자가 정책을 쉽게 작성하고, 정책 충돌을 탐지하기 위한 정보를 제공하기 위해 사용자와 IoT 디바이스에 대한 정보를 알고 있어야한다. 따라서 IoT 디바이스 역시 플랫폼에 등록되어야 한다.
+3. 정책 작성
+> 플랫폼 매니저는 PDP엔진과 PRP(정책 저장소)를 가지고 있다. 따라서 사용자가 PAP(Policy Editor)를 통해 정책을 작성하고 난 뒤 정책을 반영하기 위해 플랫폼 매니저는 PAP와 통신한다. 
+
 ## 구현
 > 웹 서버를 만들기 위해 Spring의 구조대로 Controller와 Model을 분리하였으며 JPA Repository를 이용해 데이터베이스 연결을 하였다. 또한 PDPInterface의 경우 PDPServer에서 사용했던 것을 그대로 사용하였고 데이터베이스 연결 부분만 Repository로 변경하였다.
 
