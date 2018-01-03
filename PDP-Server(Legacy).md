@@ -13,7 +13,11 @@
 ## Design
 ### 1. Architecture Diagram
 <kbd>![PDP Architecture Design](https://github.com/SELab-IoT/IoT-Documents/blob/master/Diagrams/arc.png)</kbd>
-> Diagram 설명
+> PDP Server는 PDP 모듈과 복수의 정책 저장소를 포함한다.
+PDP 모듈은 Core 패키지와 Interface 패키지로 나뉘며 Core에서는 정책 평가 기능을 Interface에 제공한다.
+Interface는 Core를 활용하기 위한 인터페이스와 REST API를 제공하기 위한 서버로 이루어져 있다.
+정책 저장소에는 정책 집합마다 디렉토리가 존재하며 사용자는 정책 평가 요청시에 어떤 정책 집합을 사용할지 선택한다.
+
 ### 2. Communication Diagram
 ![alttext](imageurl)
 > Diagram 설명
