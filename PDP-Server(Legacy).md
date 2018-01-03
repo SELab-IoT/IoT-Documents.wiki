@@ -12,7 +12,7 @@
 > 클라이언트에게 HTTP API를 제공하기 위해 HTTPServer 클래스를 사용한다.
 ## Design
 ### 1. Architecture Diagram
-![PDP Architecture Design](imageurl)
+![PDP Architecture Design](https://github.com/SELab-IoT/IoT-Documents/blob/master/Diagrams/arc.png)
 > Diagram 설명
 ### 2. Communication Diagram
 ![alttext](imageurl)
