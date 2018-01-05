@@ -56,7 +56,7 @@
 
 ### 4. 정책 평가
 <kbd>![정책 평가](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/%EC%A0%95%EC%B1%85%20%ED%8F%89%EA%B0%80.png?raw=true)
-> 작성중...
+> 정책 평가 시 플랫폼 매니저는 요청을 XACML Request형태로 변환한 뒤 PDP엔진을 이용해 정책을 평가한다. 어떤 정책을 사용하여 평가할 것인지를 결정하기 위해 pepID를 받아와야하고, 해당 정책에 필요한 속성(userID, deviceID, action, ...)들을 받아와야한다. 정책 평가를 위해선 사용자가 어떤 자원에 대해 요청할 것인지 알아야할 필요가 있으므로 디바이스 조회가 선행되어야한다.  
 
 ### 5. 조회
 <kbd>![조회](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/%EC%A1%B0%ED%9A%8C.png?raw=true)
