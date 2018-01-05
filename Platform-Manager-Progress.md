@@ -1,22 +1,4 @@
 # Platform Manager
-> platform manager 개발 progress입니다.
-
-## ~ 09/27
-> platform manager의 설계를 작성하였습니다.
-### PEP 등록
-<kbd>![pep등록](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/pep%EB%93%B1%EB%A1%9D.png?raw=true)
-### Device 등록
-<kbd>![device등록](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/device%EB%93%B1%EB%A1%9D.png?raw=true)
-### 조회
-<kbd>![조회](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/%EC%A1%B0%ED%9A%8C.png?raw=true)
-### 정책 작성
-<kbd>![정책 작성](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/%EC%A0%95%EC%B1%85%20%EC%9E%91%EC%84%B1.png?raw=true)
-### 정책 평가
-<kbd>![정책 평가](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/%EC%A0%95%EC%B1%85%20%ED%8F%89%EA%B0%80.png?raw=true)
-
-## 11/27
-> 플랫폼 매니저에 대한 정리중
-# Platform Manager
 > 정책을 작성하고 충돌을 해결하는 클라이언트를 사용자에게 제공하기 위해선 사용자, 사용자의 디바이스, 정책의 영향을 받는 다른 사용자들의 정보가 필요하다. 예를 통해 살펴보면, 스마트카에 대한 가족들의 정책을 작성하고자할 때, 먼저 타겟(스마트카) 리소스를 알아야할 것이다. 그리고 그 리소스를 누가(아들, 아버지 혹은 가족 전체 등) 사용할 수 있는지를 정의할 것이고, 사용할 수 있는 조건(시간, 동승자 여부 등)을 정의할 것이다. 이 것을 XACML을 바로 작성하는 것이 아니라 쉬운 인터페이스를 통해 작성할 수 있도록 할 경우 사용자가 리소스, 리소스를 사용할 사람들, 조건들에 대한 정보를 볼 수 있어야할 것이다. 따라서 이러한 정보를 수집하고 효과적으로 관리, 제공할 수 있는 중앙시스템이 필요하다. 이를 프로젝트 내에선 **플랫폼 매니저**(가칭)라고 한다. 
 
 ## Platform Manager 구현 기술
@@ -54,15 +36,31 @@
 | False | findByActiveFalse() | … where x.active = false |
 | IgnoreCase | findByFirstnameIgnoreCase | … where UPPER(x.firstame) = UPPER(?1) |
 
-## 요구사항 및 설계?
-> 플랫폼 매니저는 전체적으로 4가지의 큰 기능을 가지고 있다.
-1. PEP 등록
-> PEP가 플랫폼 안에서 정책 평가를 요청하고 서비스를 제공하기 위해선 먼저 플랫폼에 등록될 필요가 있다.
-현재로는 한 사람이 여러 개의 PEP를 가지고 있는 경우를 고려하였으며 여러 사람이 한 PEP를 관리하는 경우는 고려하지 않았다. 한 사람이 여러 개의 PEP를 관리하기 위해 PEP를 PEP Group으로 묶었고 이를 관리하기 위해 그룹을 생성해야한다.
-2. Device 등록
+## 설계
+> 플랫폼 매니저는 크게 4가지의 주요 기능을 포함한다.
+
+### 1. PEP 등록
+<kbd>![pep등록](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/pep%EB%93%B1%EB%A1%9D.png?raw=true)
+> PEP가 플랫폼 안에서 정책 평가를 요청하고 서비스를 제공하기 위해선 먼저 플랫폼에 등록될 필요가 있다.  
+현재로는 한 사람이 여러 개의 PEP를 가지고 있는 경우를 고려하였으며 여러 사람이 한 PEP를 관리하는 경우는 고려하지 않았다.  
+한 사람이 여러 개의 PEP를 관리하기 위해 PEP를 PEP Group으로 묶었고 이를 관리하기 위해 그룹을 생성해야한다.
+
+### 2. Device 등록
+<kbd>![device등록](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/device%EB%93%B1%EB%A1%9D.png?raw=true)
 > 플랫폼 매니저는 사용자가 정책을 쉽게 작성하고, 정책 충돌을 탐지하기 위한 정보를 제공하기 위해 사용자와 IoT 디바이스에 대한 정보를 알고 있어야한다. 따라서 IoT 디바이스 역시 플랫폼에 등록되어야 한다.
-3. 정책 작성
-> 플랫폼 매니저는 PDP엔진과 PRP(정책 저장소)를 가지고 있다. 따라서 사용자가 PAP(Policy Editor)를 통해 정책을 작성하고 난 뒤 정책을 반영하기 위해 플랫폼 매니저는 PAP와 통신한다. 
+
+### 3. 정책 관리
+<kbd>![정책 작성](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/%EC%A0%95%EC%B1%85%20%EC%9E%91%EC%84%B1.png?raw=true)
+> 플랫폼 매니저는 PDP 엔진과 PRP(정책 저장소)를 포함한다.  
+따라서 사용자가 PAP(Policy Editor)를 통해 정책을 작성하고 난 뒤, 정책을 반영하기 위해 플랫폼 매니저는 PAP와 통신한다.
+
+### 4. 정책 평가
+<kbd>![정책 평가](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/%EC%A0%95%EC%B1%85%20%ED%8F%89%EA%B0%80.png?raw=true)
+> 작성중...
+
+### 5. 조회
+<kbd>![조회](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/%EC%A1%B0%ED%9A%8C.png?raw=true)
+> 작성중...
 
 ## 구현
 > 웹 서버를 만들기 위해 Spring의 구조대로 Controller와 Model을 분리하였으며 JPA Repository를 이용해 데이터베이스 연결을 하였다. 또한 PDPInterface의 경우 PDPServer에서 사용했던 것을 그대로 사용하였고 데이터베이스 연결 부분만 Repository로 변경하였다.
@@ -83,3 +81,9 @@
 ## 한계
 1. 표준과의 차이
 > XACML을 사용하는 oneM2M에서 제안하는 보안 가이드라인에서는 PDP가 접근 제어 결정에 필요한 접근 제어 정책을 PRP에게 요청하게 되는데 이 요청은 oneM2M에서 "accessControlPolicy"로 표현이 된다. 하지만 현재의 설계 및 구현 형태로는 PDP와 PRP가 붙어있는 상태이며 이는 PDP가 동적으로 행동하기 어려워지도록 하는 원인이 된다. 앞으로 이를 표준에 맞춰 구현 및 설계를 변경해야할 부분이다.
+
+## Platform Manager 개발 일지
+### ~ 09/27
+> Platform Manager의 설계를 작성하였습니다(상기 커뮤니케이션 다이어그램 참조).
+### 11/27
+> Platform Manager에 대한 개발과 Wiki 정리를 진행하고 있습니다.
