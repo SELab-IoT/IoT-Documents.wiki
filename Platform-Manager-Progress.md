@@ -36,7 +36,7 @@
 | False | findByActiveFalse() | … where x.active = false |
 | IgnoreCase | findByFirstnameIgnoreCase | … where UPPER(x.firstame) = UPPER(?1) |
 
-## 설계
+## 프로토콜 설계
 > 플랫폼 매니저는 크게 4가지의 주요 기능을 포함한다.
 
 ### 1. PEP 등록
@@ -58,7 +58,7 @@
 <kbd>![정책 평가](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/%EC%A0%95%EC%B1%85%20%ED%8F%89%EA%B0%80.png?raw=true)
 > 정책 평가 시 플랫폼 매니저는 요청을 XACML Request형태로 변환한 뒤 PDP엔진을 이용해 정책을 평가한다. 어떤 정책을 사용하여 평가할 것인지를 결정하기 위해 pepID를 받아와야하고, 해당 정책에 필요한 속성(userID, deviceID, action, ...)들을 받아와야한다. 정책 평가를 위해선 사용자가 어떤 자원에 대해 요청할 것인지 알아야할 필요가 있으므로 디바이스 조회가 선행되어야한다.  
 
-### 5. 조회
+### *. 조회
 <kbd>![조회](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/%EC%A1%B0%ED%9A%8C.png?raw=true)
 > 애플리케이션은 플랫폼 매니저에게 PEP 그룹, PEP, 디바이스 엔티티 정보를 요청한다.  
 조회 자체는 사용자가 사용하는 기능이 아니지만, 다른 기능들이 엔티티 정보를 얻기 위해 사용하는 기본 기능이다.
@@ -66,21 +66,21 @@
 ## 구현
 > 웹 서버를 만들기 위해 Spring의 구조대로 Controller와 Model을 분리하였으며 JPA Repository를 이용해 데이터베이스 연결을 하였다. 또한 PDPInterface의 경우 PDPServer에서 사용했던 것을 그대로 사용하였고 데이터베이스 연결 부분만 Repository로 변경하였다.
 
-1. PDPInterface
+### 1. PDPInterface
 > 싱글톤 객체로 사용하며 PDP 객체를 가지고 있다. PDP 객체에 실질적으로 평가를 요청하거나 PDP 객체를 만들어내는 역할을 하고 있다. 싱글톤 객체를 사용하는 이유는 PDP 객체에 대한 신뢰성을 보장하기 위해서이다. 예를 들어 PDP 객체가 여러 곳에 존재할 경우 여러 PEP가 PDP에 요청을 보내고 있는 상황에서 도중에 PDP 설정이 바뀌게 되면 서로 다른 설정을 가지고 있는 PDP 객체가 존재할 수 있고 이 때문에 PEP에게 신뢰성이 있는 평가를 제공할 수 없게 된다. 이를 막기 위해 PDP 객체를 중복 없이 가지고 있기 위해 싱글톤을 이용해서 사용하고 있다.
-2. XACMLConverter
+### 2. XACMLConverter
 > 평가 요청을 하려는 데이터를 XACML 형태로 바꿔주는 Converter다. Json형태로 들어오는 요청으로 부터 attributes를 가져오고 각각의 attributes마다 category, id 등을 얻어내서 XACML Request를 만들어낸다. 현재는 Json 형태를 XACML 형태로 변환하는 부분만 되어있지만 앞으로 평가 결과 응답 역시 Json을 통해 쉬운 포맷으로 전달해야한다. XACML 변환을 PEP에서 하지 않는 이유는 리소스에 대한 정보를 PEP와 플랫폼 매니저 두 곳에서 가지고 있으면 정보 충돌이 일어날 수 있기 때문에 이를 방지하기 위해 플랫폼 매니저에서 그 정보를 모두 가지고 있도록 했기 때문이다. 따라서 PEP의 역할인 XACML 변환 기능을 플랫폼 매니저에서 하기로 하였다.
 
 ### 기능
-1. pdp evaluate
+#### 1. pdp evaluate
 > pep의 id를 이용해 pep가 이용하는 PDP 아름을 찾아낸다. PDP 이름을 이용해 PDP 객체를 찾아내며 PDP 객체에 평가 요청을 하게 된다. 이 때 아직 XACMLConverter가 사용되고 있지 않으며 단순하게 들어온 요청을 PDP에 전달하는 역할만 하고 있다. 추후에 XACML 변환기능을 추가하여 PEP의 변환 역할을 수행할 수 있도록 해야한다.
-2. XACML request 변환
+#### 2. XACML request 변환
 > XACML 형태로 변환하기 위해 특정 PolicySet 혹은 Policy 집합이 사용하는 리소스의 id, category등을 가지고 있어야한다. 따라서 데이터베이스로는 Attribute, Category, DataType등이 있고 또한 PEP와 Policy에 대한 정보도 필요하기 때문에 PEP와 Policy 역시 있어야 한다. 해당 정보를 가지고 Json형태로 들어오는 요청을 XACML Request로 변환하는 역할을 하고 있다.
-3. PDP reload
+#### 3. PDP reload
 > 추후 개발 예정인 PAP에서 정책을 수정할 경우 그 정책을 로드할 PDP를 다시 불러오는 기능이다. balana의 라이브러리 지원의 한계로 PDP 객체가 동적으로 정책을 불러오지 못하기 때문에 PDP 객체를 새롭게 만드는 역할을 한다.
 
-## 한계
-1. 표준과의 차이
+## Issues
+### 1. 표준과의 차이
 > XACML을 사용하는 oneM2M에서 제안하는 보안 가이드라인에서는 PDP가 접근 제어 결정에 필요한 접근 제어 정책을 PRP에게 요청하게 되는데 이 요청은 oneM2M에서 "accessControlPolicy"로 표현이 된다. 하지만 현재의 설계 및 구현 형태로는 PDP와 PRP가 붙어있는 상태이며 이는 PDP가 동적으로 행동하기 어려워지도록 하는 원인이 된다. 앞으로 이를 표준에 맞춰 구현 및 설계를 변경해야할 부분이다.
 
 ## Platform Manager 개발 일지
