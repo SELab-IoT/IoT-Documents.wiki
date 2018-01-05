@@ -86,5 +86,7 @@
 ## Platform Manager 개발 일지
 ### ~ 09/27
 > Platform Manager의 설계를 작성하였습니다(상기 커뮤니케이션 다이어그램 참조).
-### 11/27
+### ~ 11/27
 > Platform Manager에 대한 개발과 Wiki 정리를 진행하고 있습니다.
+### ~ 1/5
+> Wiki 정리를 일단락 지었습니다.
