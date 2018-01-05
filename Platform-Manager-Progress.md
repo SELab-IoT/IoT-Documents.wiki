@@ -60,7 +60,8 @@
 
 ### 5. 조회
 <kbd>![조회](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/%EC%A1%B0%ED%9A%8C.png?raw=true)
-> 작성중...
+> 애플리케이션은 플랫폼 매니저에게 PEP 그룹, PEP, 디바이스 엔티티 정보를 요청한다.  
+조회 자체는 사용자가 사용하는 기능이 아니지만, 다른 기능들이 엔티티 정보를 얻기 위해 사용하는 기본 기능이다.
 
 ## 구현
 > 웹 서버를 만들기 위해 Spring의 구조대로 Controller와 Model을 분리하였으며 JPA Repository를 이용해 데이터베이스 연결을 하였다. 또한 PDPInterface의 경우 PDPServer에서 사용했던 것을 그대로 사용하였고 데이터베이스 연결 부분만 Repository로 변경하였다.
