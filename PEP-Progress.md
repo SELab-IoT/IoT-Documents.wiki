@@ -11,7 +11,7 @@
 
 
 ## 10월
->
+> PEP와 PDP서버간 HTTP request 환경 구상
 
 ## 11월 ~ 현재
-> PEP와 PDP서버간 HTTP request 송수신 구축중
+> PEP와 PDP서버간 HTTP request 환경 개발
