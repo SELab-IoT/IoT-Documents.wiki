@@ -27,4 +27,4 @@
 * [PEP](https://github.com/SELab-IoT/IoT-Documents/wiki/PEP-Progress) (TBA)
 * [PAP](https://github.com/SELab-IoT/IoT-Documents/wiki/PAP-Progress) (TBA)
 * [Platform Manager](https://github.com/SELab-IoT/IoT-Documents/wiki/Platform-Manager-Progress)
-* [SAT4J & Policy Conflict Detecting Algorithm](https://github.com/SELab-IoT/IoT-Documents/wiki/SAT4J-Process)
+* [SAT4J & Policy Conflict Detecting Algorithm](https://github.com/SELab-IoT/IoT-Documents/wiki/Policy-Conflict-Detecting-Algorithm)
