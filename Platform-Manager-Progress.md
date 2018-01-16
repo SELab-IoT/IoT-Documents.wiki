@@ -45,6 +45,7 @@
 > PEP가 플랫폼 안에서 정책 평가를 요청하고 서비스를 제공하기 위해선 먼저 플랫폼에 등록될 필요가 있다.  
 현재로는 한 사람이 여러 개의 PEP를 가지고 있는 경우를 고려하였으며 여러 사람이 한 PEP를 관리하는 경우는 고려하지 않았다.  
 한 사람이 여러 개의 PEP를 관리하기 위해 PEP를 PEP Group으로 묶었고 이를 관리하기 위해 그룹을 생성해야한다.
+* 제약조건: PEPID는 PEP가 처음 갖고 있으며, 바뀔 일은 없다고 가정한다.
 
 ### 2. Device 등록
 <kbd>![device등록](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/device%EB%93%B1%EB%A1%9D.png?raw=true)
