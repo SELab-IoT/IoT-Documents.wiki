@@ -53,10 +53,10 @@
 > 명령어 : sudo apt-get install x11vnc xinetd
 > 2. 해상도 변경
 > /boot/config.txt 파일에서 해상도 변경 가능
-> # uncomment to force a console size. By default it will be display's size minus
-> # overscan.
-> #framebuffer_width=1280
-> #framebuffer_height=720
+> \# uncomment to force a console size. By default it will be display's size minus
+> \# overscan.
+> \#framebuffer_width=1280
+> \#framebuffer_height=720
 > 3. 설정 적용 재부팅
 > 명령어 : sudo reboot
 > 4. vnc 연결 비밀번호 설정
