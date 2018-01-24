@@ -47,6 +47,26 @@
 
 > * [설정 블로그 글](http://blog.naver.com/PostView.nhn?blogId=elepartsblog&logNo=221048055360&parentCategoryNo=&categoryNo=34&viewDate=&isShowPopularPosts=false&from=postView)  
 
+> vnc 설정이 막혀서 다른 경로의 방법으로 다시 vnc 연결
+> 1. x11vnc 설치
+> 라즈베리파이에 x11vnc 패키지를 설치 (SSH접속으로 가능)
+> 명령어 : sudo apt-get install x11vnc xinetd
+> 2. 해상도 변경
+> /boot/config.txt 파일에서 해상도 변경 가능
+> # uncomment to force a console size. By default it will be display's size minus
+> # overscan.
+> #framebuffer_width=1280
+> #framebuffer_height=720
+> 3. 설정 적용 재부팅
+> 명령어 : sudo reboot
+> 4. vnc 연결 비밀번호 설정
+> 명령어 x11vnc -storepasswd
+> 5. VNC Server x11vnc 실행
+> 명령어 : x11vnc -display 0: -auth ~/.Xauthority -usepw
+> 6. REALVNC 윈도우에 설치
+> 경로 : https://www.realvnc.com/download/viewer/
+> [설정 블로그 글](http://webnautes.tistory.com/549)
+
 ***
 
 #### 1-3. 웹서버 구축 APACHE + MySQL + PHP)
