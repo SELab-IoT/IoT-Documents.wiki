@@ -67,7 +67,7 @@
 
 ## DB 스키마
 <kbd>![DB스키마](https://github.com/SELab-IoT/IoT-Documents/blob/master/Diagrams/platformManager_DB_schema.png?raw=true)</kbd>
-> To be explained.
+> UserProfile은 User에 포함되는 것으로 변경
 
 ## 구현
 > 웹 서버를 만들기 위해 Spring의 구조대로 Controller와 Model을 분리하였으며 JPA Repository를 이용해 데이터베이스 연결을 하였다. 또한 PDPInterface의 경우 PDPServer에서 사용했던 것을 그대로 사용하였고 데이터베이스 연결 부분만 Repository로 변경하였다.
