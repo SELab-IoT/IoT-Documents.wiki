@@ -16,3 +16,6 @@
 > PEP와 PDP서버간 HTTP request 환경 개발
 ## 1월
 > NVC 연결이 안되요....
+
+## 2월
+> 플라스크 기초지식 : https://www.slideshare.net/dahlmoon/20170331
