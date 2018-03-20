@@ -1,9 +1,9 @@
 [SAT4J INTRO-1](http://www.evernote.com/l/AhUTHSZL7blKk7b6VCPrYQl9zk61o2v0y24/)
 
 # Policy Example
-<kbd>
+<code>
 
-**Subjects**  
+**Subjects**
 
 부모님    
 아이들  
@@ -44,4 +44,4 @@
 [부모님은 어떤 자원이든 사용할 수 있다.]  
 
 * [] 는 서브젝트에 따른 default 정책으로, 정책 편집기에서 정책 작성자로 하여금 반드시 작성하게 끔 강제할 필요가 있음.
-</kbd>
+</code>
