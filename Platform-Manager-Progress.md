@@ -44,6 +44,7 @@
 1. deviceID, pepID, userID, pepGroupID 등의 ID를 전부 Id로 변경함(일관성이 없는 문제가 있었음).
 2. 디바이스 등록과 프로필 조회에서의 action의 param이 형식이 불일치하는 문제가 있음  
 -> [{"name":"temperature", "type":"int"}, {...}] 이 형식으로 고정할 것.
+3. PEP는 기본적으로 '멍청'하기 때문에 App이 PEP와 통신할 때 PEP가 Platform Manager와 통신하게 된다면 기본적으로 자신의 userId를 보내주도록 할 것(e.g. 4. 정책 평가 -> step 1)
 
 ## 프로토콜 설계
 > 플랫폼 매니저는 크게 4가지의 주요 기능을 포함한다.
