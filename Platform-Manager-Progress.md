@@ -37,6 +37,14 @@
 | False | findByActiveFalse() | … where x.active = false |
 | IgnoreCase | findByFirstnameIgnoreCase | … where UPPER(x.firstame) = UPPER(?1) |
 
+
+## Notices(매우 중요!)
+> 아래 프로토콜 설계에서의 변경점
+
+1. deviceID, pepID, userID, pepGroupID 등의 ID를 전부 Id로 변경함(일관성이 없는 문제가 있었음).
+2. 디바이스 등록과 프로필 조회에서의 action의 param이 형식이 불일치하는 문제가 있음  
+-> [{"name":"temperature", "type":"int"}, {...}] 이 형식으로 고정할 것.
+
 ## 프로토콜 설계
 > 플랫폼 매니저는 크게 4가지의 주요 기능을 포함한다.
 
