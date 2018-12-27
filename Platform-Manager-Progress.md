@@ -63,20 +63,26 @@
 /groups method:POST
 {
   userId:"frebern",
-  pepGroupId:2,
+  pepGroupName:"family",
   pepGroupPW:SHA3-256("passwd"),
-  pepGroupName:"family"
-  pepProfile:{pep 프로필 json}
+  pepProfile:{
+    pepId:"pep_1",
+    pepName:"MyPEP",
+    pepIp:"xxx.xxx.xxx.xxx"
+  }
 }
 
 7.a.2. 기존 그룹 선택 후 등록
 /groups method:POST
 {
   userId:"frebern",
-  pepGroupId:2
-  pepProfile:{pep 프로필 json}
+  pepGroupId:2,
+  pepProfile:{
+    pepId:"pep_1",
+    pepName:"MyPEP",
+    pepIp:"xxx.xxx.xxx.xxx"
+  }
 }
-
 
 7.b. PEP가 속한 그룹이 있는 경우 그룹 패스워드 체크 후 그룹에 사용자 추가
 /groups method:POST
