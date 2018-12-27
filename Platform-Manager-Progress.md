@@ -92,7 +92,12 @@
   pepGroupPW:SHA3-256("passwd")
 }
 
-Step 8 이후로 싹다 삭제
+Step 8 이후로 싹다 삭제하고
+response로 ack/nack만 보내줌.
+{
+  success:true,
+  reason:"success가 false 인 경우에만 필요하다면 작성. 일단 지금은 미작성"
+}
 </pre>
 
 ### 2. Device 등록
