@@ -56,6 +56,38 @@
 현재로는 한 사람이 여러 개의 PEP를 가지고 있는 경우를 고려하였으며 여러 사람이 한 PEP를 관리하는 경우는 고려하지 않았다.  
 한 사람이 여러 개의 PEP를 관리하기 위해 PEP를 PEP Group으로 묶었고 이를 관리하기 위해 그룹을 생성해야한다.
 * 제약조건: PEPID는 PEP가 처음 갖고 있으며, 바뀔 일은 없다고 가정한다.
+#### 프로토콜 모순 제거 
+<pre>
+7.a. PEP가 속한 그룹이 없는 경우.
+7.a.1. 새 그룹 생성
+/groups method:POST
+{
+  userId:"frebern",
+  pepGroupId:2,
+  pepGroupPW:SHA3-256("passwd"),
+  pepGroupName:"family"
+  pepProfile:{pep 프로필 json}
+}
+
+7.a.2. 기존 그룹 선택 후 등록
+/groups method:POST
+{
+  userId:"frebern",
+  pepGroupId:2
+  pepProfile:{pep 프로필 json}
+}
+
+
+7.b. PEP가 속한 그룹이 있는 경우 그룹 패스워드 체크 후 그룹에 사용자 추가
+/groups method:POST
+{
+  userId:"frebern",
+  pepGroupId:2,
+  pepGroupPW:SHA3-256("passwd")
+}
+
+Step 8 이후로 싹다 삭제
+</pre>
 
 ### 2. Device 등록
 <kbd>![device등록](https://github.com/SELab-IoT/IoT-Documents/blob/master/Wiki%20Resource/platform%20manager/device%EB%93%B1%EB%A1%9D.png?raw=true)
