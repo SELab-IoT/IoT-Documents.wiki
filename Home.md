@@ -7,14 +7,12 @@
 
 ### Getting Started
 본 프로젝트에서 개발하는 솔루션은 아래와 같이 5개의 컴포넌트로 구성된다.
-각 컴포넌트간의 통신 프로토콜에 대한 문서는 [통신 프로토콜](ProtocolLink)을 참조하라.
+각 컴포넌트간의 통신 프로토콜에 대한 문서는 [통신 프로토콜](UseCases_Protocols)을 참조하라.
 
-![Solution Overview](./pictures/MainPage/overview.png)
- - [Platform Manager](./PlatformManager)
- - [PEP(Policy Entry Point)](PEPLink)
- - [Android Application](AppLink)
- - [IoT Devices](DeviceLink)
-   - [Airconditioner](PolicyEditorLink)
-   - [Speaker](PolicyEditorLink)
- - [Policy Editor](PolicyEditorLink) 
-   - [Conflict Detector](PolicyEditorLink)
+![Solution Overview](pictures/MainPage/overview.png)
+ - [Platform Manager](PlatformManager)
+ - [PEP(Policy Entry Point)](PEP)
+ - [Android Application](AndroidApplication)
+ - [IoT Devices](IoT_Devices)
+ - [Policy Editor](PolicyEditor) 
+   - [Conflict Detector](ConflictDetector)
