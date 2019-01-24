@@ -1,30 +1,20 @@
-# SELab IoT Project Wiki
+﻿# IoT Access Control Project Document
 
-## 1. Research Overview
+## Main Page
+
 ### Objective
-> 본 연구는 IoT 환경에 세밀한 환경 인식 접근제어를 적용하여 IoT 자원을 보호하고 더 나아가 IoT 환경의 일반 사용자들도 친숙하게 사용 가능한 접근 제어 솔루션을 개발하는 것이다.
-### 참여 연구원
-> **안윤근, 오지강, 오용택, 이기찬, 이학진**
+본 연구는 IoT 환경에 세밀한 상황 인식 접근제어를 적용하여 IoT 자원을 보호하고 더 나아가 IoT 환경의 일반 사용자들도 친숙하게 사용할 수 있는 접근제어 솔루션을 개발하는 것이다.
 
-## 2. Milestone
-![Milestone](https://github.com/SELab-IoT/IoT-Documents/blob/master/Diagrams/milestone.png?raw=true)
+### Getting Started
+본 프로젝트에서 개발하는 솔루션은 아래와 같이 5개의 컴포넌트로 구성된다.
+각 컴포넌트간의 통신 프로토콜에 대한 문서는 [통신 프로토콜](ProtocolLink)을 참조하라.
 
-## 3. Materials(References)
-> See [Materials(References)](https://github.com/SELab-IoT/IoT-Documents/wiki/Materials(References))
-
-## 4. Getting Started
-### PDP Develop
-* [PDP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Server-Getting-Started)
-
-### PEP Develop
-* [PEP Develop](https://github.com/SELab-IoT/IoT-Documents/wiki/PEP-Getting-Started)
-
-### PAP Develop
-> TBA
-
-## 5. Progress
-* [PDP](https://github.com/SELab-IoT/IoT-Documents/wiki/PDP-Progress)
-* [PEP](https://github.com/SELab-IoT/IoT-Documents/wiki/PEP-Progress) (TBA)
-* [PAP](https://github.com/SELab-IoT/IoT-Documents/wiki/PAP-Progress) (TBA)
-* [Platform Manager](https://github.com/SELab-IoT/IoT-Documents/wiki/Platform-Manager-Progress)
-* [SAT4J & Policy Conflict Detecting Algorithm](https://github.com/SELab-IoT/IoT-Documents/wiki/Policy-Conflict-Detecting-Algorithm)
+![Solution Overview](./pictures/MainPage/overview.png)
+ - [Platform Manager](./PlatformManager)
+ - [PEP(Policy Entry Point)](PEPLink)
+ - [Android Application](AppLink)
+ - [IoT Devices](DeviceLink)
+   - [Airconditioner](PolicyEditorLink)
+   - [Speaker](PolicyEditorLink)
+ - [Policy Editor](PolicyEditorLink) 
+   - [Conflict Detector](PolicyEditorLink)
