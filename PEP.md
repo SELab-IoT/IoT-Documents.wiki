@@ -16,7 +16,7 @@
 
 ### Bluetooth API
 #### 1. Get PEP Profile
-- Description: PEP 프로필을 파일을 읽고 반환한다.  C로 작성된 별도의 프로그램에서 처리한다[Note 1].
+- Description: PEP 프로필을 파일을 읽고 반환한다.  C로 작성된 별도의 프로그램에서 처리한다[[Note 1](PEP#notes)].
 - Request: **"profile"** 문자열을 시리얼로 전송
 - Response: **'resources/profile/pep.profile'** 파일을 시리얼로 반환
 
@@ -84,7 +84,7 @@
 - https://github.com/SELab-IoT/IoT-PEP
 
 #### Usage
-- 실행 명령어: **sudo ./server.sh** [Note 5]
+- 실행 명령어: **sudo ./server.sh** [[Note 5](PEP#notes)]
 
 ### Notes
 - Note 1 

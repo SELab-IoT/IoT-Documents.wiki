@@ -14,5 +14,5 @@
  - [PEP(Policy Entry Point)](PEP)
  - [Android Application](AndroidApplication)
  - [IoT Devices](IoT_Devices)
- - [Policy Editor](PolicyEditor) 
+ - Policy Editor
    - [Conflict Detector](ConflictDetector)

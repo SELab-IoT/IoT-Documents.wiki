@@ -19,7 +19,7 @@
 ![Platform Manager 아키텍처](pictures/PlatformManager/architecture.png)
  - controller
    - REST API와 로직을 담당한다.
-   - 로직 부분은 분리하여 차후 service 패키지로 이전할 것을 권장한다[Note 1].
+   - 로직 부분은 분리하여 차후 service 패키지로 이전할 것을 권장한다[[Note 1](PlatformManager#notes)].
  - service
    - 로직을 담당하는 패키지이다.
  - util
@@ -41,7 +41,7 @@
  - PEP - PEP의 정보를 저장한다.
  - Device - 사물 인터넷 디바이스 정보를 저장한다. 해당 디바이스를 관리하는 PEP를 외래키로 가진다.
  - DeviceAction - 디바이스별 수행 가능한 액션을 저장한다.
- - PDP[Note 3] - config.xml에 작성된 PDP의 목록을 저장한다.
+ - PDP[[Note 3](PlatformManager#notes)] - config.xml에 작성된 PDP의 목록을 저장한다.
    - 현재는 1개의 PDP만을 사용하지만, 정책 집합 분류에 따라 여러 개의 PDP를 사용하게 될 수 있다.
  
 ### REST API
@@ -88,7 +88,7 @@
 - Response: [[유저1, 세션키1], [유저2, 세션키2], ...]
 
 
-#### 2. PEP Registration[Note 4]
+#### 2. PEP Registration[[Note 4](PlatformManager#notes)]
 1) 새 PEP 그룹 생성 후 PEP 추가
 - Description: 새 PEP 그룹을 생성하고 선택한 PEP를 그룹에 추가한다.
 - URL: /groups (POST)
@@ -150,7 +150,7 @@
 |--|--|--|
 | PEP has a PEP Group | { "hasGroup" : true, "pepGroupId" : 3 } | PEP가 속한 그룹이 있음을 알리고 소속된 그룹의 식별자를 반환한다. |
 | PEP has no PEP Group | { "hasGroup" : false } | PEP가 속한 그룹이 없음을 알린다. |
-| User not found | { "error" : "No User Info" } | 적법한 유저가 아닌경우의 에러메시지[Note 5]. |
+| User not found | { "error" : "No User Info" } | 적법한 유저가 아닌경우의 에러메시지[[Note 5](PlatformManager#notes)]. |
 
 #### 3. Get PEP Group Profile for given User
 1) Get PEP Profiles
@@ -269,7 +269,7 @@
 |--|--|--|
 | No PDP name | 400 | 파라미터에 pdpName을 넣지 않은 경우 Bad Request |
 | Reload Failed | 400 | 리로드 중 예외 발생(e.g. config.xml에 없는 pdpName) |
-| Reload Success | "reloadSuccess" | 리로드 성공[Note 6] |
+| Reload Success | "reloadSuccess" | 리로드 성공[[Note 6](PlatformManager#notes)] |
 
 ### Getting Started
 
