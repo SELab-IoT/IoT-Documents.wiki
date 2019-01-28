@@ -45,24 +45,18 @@
 앱 실행시 미리 등록해둔 유저로 자동 로그인되도록 만들어놓은 상태이다.
 
 ##### 새 PEP 등록
-<img width="33%" height="33%" alt="새 PEP 등록 : 페어링 된 기기 목록" src="pictures/AndroidApplication/PEPRegistrationActivity.jpg" />
-
-
+<img width="33%" height="33%" alt="새 PEP 등록 : 페어링 된 기기 목록" src="pictures/AndroidApplication/PEPRegistrationActivity.jpg" />  
 새 PEP 등록 메뉴이다.  
 휴대폰의 블루투스가 켜져있어야 하며 휴대폰과 페어링된 기기의 목록을 보여준다.  
 PEP와 미리 페어링 되어있어야 한다(연결되어 있을 필요는 없다).  
 아래 '페어링 된 기기 목록' 버튼을 누르면 페어링 목록이 새로고침된다.  
 
+<img width="33%" height="33%" alt="새 PEP 등록 : PEP 선택" src="pictures/AndroidApplication/PEPRegistrationActivity_OnSelectedPEPHasNoGroup.jpg" />
 목록에서 PEP를 선택하면 PEP가 플랫폼에 등록되어있는지 여부에 따라 다른 동작을 수행한다.
 1. PEP가 아직 플랫폼에 등록되어있지 않다면, 아래 둘 중 하나의 선택지를 보여준다.
-  - 선택지
-    - <img width="33%" height="33%" alt="새 PEP 등록 : PEP 선택" src="pictures/AndroidApplication/PEPRegistrationActivity_OnSelectedPEPHasNoGroup.jpg" />
-    1. 새 PEP Group을 생성하고 PEP를 등록
-      - <img width="33%" height="33%" alt="새 PEP 등록 : 새 PEP Group 생성" src="pictures/AndroidApplication/NewPEPGroupActivity.jpg" />
-      - <img width="33%" height="33%" alt="새 PEP 등록 : 새 PEP Group 생성 성공" src="pictures/AndroidApplication/NewPEPGroupActivity_OnSuccess.jpg" />
-    2. 기존에 생성한 PEP Group에 PEP를 등록
-      - <img width="33%" height="33%" alt="새 PEP 등록 : 유저의 PEP Group 목록" src="pictures/AndroidApplication/PEPGroupListActivity.jpg" />
-      > 위 사진에서는 유저가 속한 PEP 그룹 리스트가 없어 목록이 비어있는 상태이다.
+| 새 PEP Group을 생성하고 PEP를 등록 | 기존에 생성한 PEP Group에 PEP를 등록 |
+|--|--|
+|<img width="33%" height="33%" alt="새 PEP 등록 : 새 PEP Group 생성" src="pictures/AndroidApplication/NewPEPGroupActivity.jpg" /><img width="33%" height="33%" alt="새 PEP 등록 : 새 PEP Group 생성 성공" src="pictures/AndroidApplication/NewPEPGroupActivity_OnSuccess.jpg" />|<img width="33%" height="33%" alt="새 PEP 등록 : 유저의 PEP Group 목록" src="pictures/AndroidApplication/PEPGroupListActivity.jpg" />|
 		
 2. PEP가 이미 플랫폼에 등록되어 있다면, 유저가 해당 PEP가 속한 PEP Group에 가입하기 위한 패스워드를 입력받는다.
   - 적법한 유저는 PEP Group의 패스워드를 알고있다고 가정한다.
