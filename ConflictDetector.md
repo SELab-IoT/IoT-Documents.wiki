@@ -93,8 +93,7 @@ SAT 문제에 대입 예시의 반례를 추가하여 UnSAT을 반환할 때까�
 #### GitHub 
 
 - https://github.com/SELab-IoT/IoT_PlatformManager/tree/xacml2bool
-- 플랫폼 매니저와 같은 레포지터리의 xacml2bool 브랜치를 사용합니다.
-   - 원래 플랫폼 매니저에 포함시킬 예정이었기 때문
+- Platform Manager와 같은 레포지터리의 xacml2bool 브랜치를 사용합니다.
 
 #### Usage
 

@@ -69,7 +69,7 @@
 
 
 ### Architecture
-![PEP 아키텍처](pep-architecture.png)
+![PEP 아키텍처](pictures/PEP/architecture.png)
  #### Package Description
  - bluetooth-server - PEP 프로필만을 반환하는 블루투스 서버이다.
  - http-server - 실질적으로 PEP 역할을 수행하는 서버이다.

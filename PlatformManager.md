@@ -16,7 +16,7 @@
 
 #### Packages
 
-![Platform Manager 아키텍처](pm-architecture.png)
+![Platform Manager 아키텍처](pictures/PlatformManager/architecture.png)
  - controller
    - REST API와 로직을 담당한다.
    - 로직 부분은 분리하여 차후 service 패키지로 이전할 것을 권장한다[Note 1].
@@ -33,7 +33,7 @@
 
 #### Database
 
-![Platform Manager ER-Diagram](pm-database.png)
+![Platform Manager DB Schema](pictures/PlatformManager/db-schema.png)
  - User - 유저의 기본 정보를 저장한다.(id, pw 등)
  - UserProfile - 유저의 상세 프로필을 저장한다. 쉽게 확장할 수 있도록 별도의 모델로 분리하였다.
  - PEPGroup - PEP의 그룹을 관리한다. N명의 유저와 M개의 PEP를 가정하여 PEP Group의 개념을 도입하였으나 현재는 1개의 PEP만을 사용하므로 큰 의미를 갖지 못한다. 
@@ -277,7 +277,6 @@
 - https://github.com/SELab-IoT/IoT-PlatformManager
 
 #### Usage
-![Platform Manager 시작 화면](pm_run.png)
 
 - **maven package** 명령 실행시 target 디렉토리에 jar 파일이 생성된다.
 - 반드시 **res**와 **conf** 폴더를 jar 파일이 있는 디렉토리에 같이 넣어야 한다.
@@ -295,5 +294,4 @@
 - Note 4. **/groups (POST)** 는 외부에서 봤을 때 오버로딩되어있습니다.
 	- 구현 상으로는 REST는 오버로딩이 없기 때문에 파라미터에 따라 직접 분기를 나눴습니다.
 - Note 5. 좀 더 엄격하게 REST API를 작성하고자 한다면 **HTTP Code 404나 400을** 반환하도록 한다(단, 이 경우 애플리케이션도 수정해야 한다).
-- Note 6. 처음 구현할 때는 간단하게 문자열로만 반환하게 했는데 필요하다면 JSON으로 바꾸는 것을 권장( e.g. { "success" : true } ). description
-- Note 2 description
+- Note 6. 처음 구현할 때는 간단하게 문자열로만 반환하게 했는데 필요하다면 JSON으로 바꾸는 것을 권장( e.g. { "success" : true } ).

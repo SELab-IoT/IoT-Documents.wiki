@@ -7,7 +7,7 @@
 - 기능별 유즈케이스 및 시퀀스 다이어그램을 바탕으로 기술합니다.
 
 ### 0. Auto Login
-![Auto Login 프로토콜](pep_registration.png)
+![Auto Login 프로토콜](pictures/UseCases_Protocols/Seq_AutoLogin.png)
 
 <pre><code>
 1. Login
@@ -29,7 +29,7 @@ Response:
 > 현재 애플리케이션에서는 로그인 실패시의 예외는 처리하고 있지 않습니다.
 
 ### 1. PEP 등록
-![PEP 등록 프로토콜](pep_registration.png)
+![PEP 등록 프로토콜](pictures/UseCases_Protocols/Seq_PEPRegistration.png)
 
 <pre><code>
 1. PEP Group 조회
@@ -50,7 +50,7 @@ Response:
 </code></pre>
 
 #### 1.1. PEP Profile 조회(Request PEP Profile)
-![PEP Profile 조회 프로토콜](pep_registration.png)
+![PEP Profile 조회 프로토콜](pictures/UseCases_Protocols/Seq_PEPProfile.png)
 
 <pre><code>
 3. PEP 프로필 요청(via 블루투스)
@@ -71,7 +71,7 @@ Response:
 </code></pre>
 
 #### 1.2. PEP 그룹에 PEP 추가(Add PEP to PEP Group)
-![PEP 그룹에 PEP 추가 프로토콜](pep_registration.png)
+![PEP 그룹에 PEP 추가 프로토콜](pictures/UseCases_Protocols/Seq_AddPEPToPEPGroup.png)
 
 <pre><code>
 [새 그룹 생성]
@@ -110,7 +110,7 @@ Request Body:
 </code></pre>
 
 #### 1.3. PEP 그룹에 사용자 가입(Add User to PEP Group)
-![PEP 그룹에 사용자 가입 프로토콜](device_registration.png)
+![PEP 그룹에 사용자 가입 프로토콜](pictures/UseCases_Protocols/Seq_AddUserToPEPGroup.png)
 <pre><code>
 2. 그룹에 유저 가입 요청
 URL: [Platform Manager]/groups (POST)
@@ -136,7 +136,7 @@ Response:
 </code></pre>
 
 ### 2. PEP 로그인(Login To PEP)
-![PEP 로그인](device_registration.png)
+![PEP 로그인](pictures/UseCases_Protocols/Seq_LoginToPEP.png)
 
 <pre><code>
 3. PEP 로그인
@@ -148,7 +148,7 @@ Request Body:
 }
 
 4. 유저 세션키 인증 요청
-URL: [Platform Manager]/session (POST
+URL: [Platform Manager]/session (POST)
 Request Body:
 {
 	"userId" : "사용자 ID",
@@ -170,7 +170,7 @@ Response:
 </code></pre>
 
 ### 3. Device 등록
-![Device 등록 프로토콜](device_registration.png)
+![Device 등록 프로토콜](pictures/UseCases_Protocols/Seq_DeviceRegistration.png)
 
 <pre><code>
 1. PEP 주변 Device 스캔
@@ -233,7 +233,7 @@ Response:
 </code></pre>
 
 ### 4. 디바이스 사용 요청/정책 평가
-![접근 제어 프로토콜](access_control.png)
+![접근 제어 프로토콜](pictures/UseCases_Protocols/Seq_DeviceUse.png)
 
 <pre><code>
 7. Device 사용 요청
@@ -319,7 +319,7 @@ Response:
 </code></pre>
 
 ### *. 사용자의 PEP 그룹 목록 조회(Request PEP Group Profiles)
-![사용자의 PEP 그룹 목록 조회 프로토콜](access_control.png)
+![사용자의 PEP 그룹 목록 조회 프로토콜](pictures/UseCases_Protocols/Seq_PEPGroupProfiles.png)
 
 <pre><code>
 1. PEP 그룹 목록 조회
