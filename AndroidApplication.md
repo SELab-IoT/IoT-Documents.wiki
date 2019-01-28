@@ -60,7 +60,7 @@ PEP와 미리 페어링 되어있어야 한다(연결되어 있을 필요는 없
 
 | 새 PEP Group을 생성하고 PEP를 등록 | 기존에 생성한 PEP Group에 PEP를 등록 |
 |--|--|
-|<img width=49% height=98% margin=1% alt="새 PEP 등록 : 새 PEP Group 생성" src="pictures/AndroidApplication/NewPEPGroupActivity.jpg" /><img width=49% height=98% margin=1% alt="새 PEP 등록 : 새 PEP Group 생성 성공" src="pictures/AndroidApplication/NewPEPGroupActivity_OnSuccess.jpg" />|<img alt="새 PEP 등록 : 유저의 PEP Group 목록" src="pictures/AndroidApplication/PEPGroupListActivity.jpg" />|
+|<img width=49% height=50% alt="새 PEP 등록 : 새 PEP Group 생성" src="pictures/AndroidApplication/NewPEPGroupActivity.jpg" /><img width=49% height=50% alt="새 PEP 등록 : 새 PEP Group 생성 성공" src="pictures/AndroidApplication/NewPEPGroupActivity_OnSuccess.jpg" />|<img alt="새 PEP 등록 : 유저의 PEP Group 목록" src="pictures/AndroidApplication/PEPGroupListActivity.jpg" />|
 		
 2. PEP가 이미 플랫폼에 등록되어 있다면, 유저가 해당 PEP가 속한 PEP Group에 가입하기 위한 패스워드를 입력받는다.
   - 적법한 유저는 PEP Group의 패스워드를 알고있다고 가정한다.
