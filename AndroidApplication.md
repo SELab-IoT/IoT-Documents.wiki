@@ -38,10 +38,7 @@
 #### Usage
 
 ##### Main Menu
-<kbd style="width:25%;height:25%">
-![메인 메뉴](pictures/AndroidApplication/MainMenuActivity.jpg)
-</kbd>
-
+<img width="25%" height="25%" alt="메인 메뉴" src="pictures/AndroidApplication/MainMenuActivity.jpg" />
 
 애플리케이션 시작시의 첫 화면이다.
 유저는 '새 PEP 등록', '등록된 PEP 목록', '정책 작성' 중 하나의 메뉴를 선택할 수 있다.
