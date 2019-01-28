@@ -54,6 +54,7 @@ PEP와 미리 페어링 되어있어야 한다(연결되어 있을 필요는 없
 <img width="33%" height="33%" alt="새 PEP 등록 : PEP 선택" src="pictures/AndroidApplication/PEPRegistrationActivity_OnSelectedPEPHasNoGroup.jpg" />
 목록에서 PEP를 선택하면 PEP가 플랫폼에 등록되어있는지 여부에 따라 다른 동작을 수행한다.
 1. PEP가 아직 플랫폼에 등록되어있지 않다면, 아래 둘 중 하나의 선택지를 보여준다.
+
 | 새 PEP Group을 생성하고 PEP를 등록 | 기존에 생성한 PEP Group에 PEP를 등록 |
 |--|--|
 |<img width="33%" height="33%" alt="새 PEP 등록 : 새 PEP Group 생성" src="pictures/AndroidApplication/NewPEPGroupActivity.jpg" /><img width="33%" height="33%" alt="새 PEP 등록 : 새 PEP Group 생성 성공" src="pictures/AndroidApplication/NewPEPGroupActivity_OnSuccess.jpg" />|<img width="33%" height="33%" alt="새 PEP 등록 : 유저의 PEP Group 목록" src="pictures/AndroidApplication/PEPGroupListActivity.jpg" />|
