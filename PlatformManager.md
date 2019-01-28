@@ -95,6 +95,9 @@
 - Response: [[유저1, 세션키1], [유저2, 세션키2], ...]
 
 
+
+---
+
 #### 2. PEP Registration[[Note 4](PlatformManager#notes)]
 
 ---
@@ -171,6 +174,9 @@
 | PEP has no PEP Group | { "hasGroup" : false } | PEP가 속한 그룹이 없음을 알린다. |
 | User not found | { "error" : "No User Info" } | 적법한 유저가 아닌경우의 에러메시지[[Note 5](PlatformManager#notes)]. |
 
+
+---
+
 #### 3. Get PEP Group Profile for given User
 
 ---
@@ -220,6 +226,9 @@
 	},
 	{ 다른 PEP Group ...}
 ]</code></pre>
+
+
+---
 
 #### 4. Device Registration
 
@@ -301,6 +310,9 @@
 | No PDP name | 400 | 파라미터에 pdpName을 넣지 않은 경우 Bad Request |
 | Reload Failed | 400 | 리로드 중 예외 발생(e.g. config.xml에 없는 pdpName) |
 | Reload Success | "reloadSuccess" | 리로드 성공[[Note 6](PlatformManager#notes)] |
+
+
+---
 
 ### Getting Started
 
