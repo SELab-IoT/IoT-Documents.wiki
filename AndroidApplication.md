@@ -38,13 +38,18 @@
 #### Usage
 
 ##### Main Menu
+<div width="25%" height="25%">
 ![메인 메뉴](pictures/AndroidApplication/MainMenuActivity.jpg)
+</div>
+
 애플리케이션 시작시의 첫 화면이다.
 유저는 '새 PEP 등록', '등록된 PEP 목록', '정책 작성' 중 하나의 메뉴를 선택할 수 있다.
 앱 실행시 미리 등록해둔 유저로 자동 로그인되도록 만들어놓은 상태이다.
 
 ##### 새 PEP 등록
 ![새 PEP 등록 : 페어링 된 기기 목록](pictures/AndroidApplication/PEPRegistrationActivity.jpg)
+
+
 새 PEP 등록 메뉴이다.
 휴대폰의 블루투스가 켜져있어야 하며 휴대폰과 페어링된 기기의 목록을 보여준다.
 PEP와 미리 페어링 되어있어야 한다(연결되어 있을 필요는 없다).
