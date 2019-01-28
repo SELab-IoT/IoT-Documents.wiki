@@ -45,11 +45,9 @@
    - 현재는 1개의 PDP만을 사용하지만, 정책 집합 분류에 따라 여러 개의 PDP를 사용하게 될 수 있다.
  
 ### REST API
-#### 1. Login
+### 1. Login
 
----
-
-1) Login
+#### 1) Login
 - Description
   - 플랫폼 매니저에 로그인하여 세션키를 발급받는다. 
   - 세션키의 유효 시간은 1시간이며 만료된 후에는 다시 로그인하여 새 세션키를 발급받아야 한다.
@@ -70,7 +68,7 @@
 
 ---
 
-2) Check Session Key
+#### 2) Check Session Key
 - Description
 	- 세션키가 유효한 세션키인지 확인한다.
 	- 만료된 세션키를 세션 목록에서 전부 제거한다.
@@ -86,7 +84,7 @@
 
 ---
 
-3) Login User List (For Debug Only)
+#### 3) Login User List (For Debug Only)
 - Description
 	- 현재 로그인된 모든 유저들의 ID와 세션키를 보여준다.
 	- 세션키 체크 전까지는 만료된 유저들도 목록에 남아있다.
@@ -94,15 +92,11 @@
 - URL: /users (GET)
 - Response: [[유저1, 세션키1], [유저2, 세션키2], ...]
 
-
-
 ---
 
-#### 2. PEP Registration[[Note 4](PlatformManager#notes)]
+### 2. PEP Registration[[Note 4](PlatformManager#notes)]
 
----
-
-1) 새 PEP 그룹 생성 후 PEP 추가
+#### 1) 새 PEP 그룹 생성 후 PEP 추가
 - Description: 새 PEP 그룹을 생성하고 선택한 PEP를 그룹에 추가한다.
 - URL: /groups (POST)
 - Parameters
@@ -120,7 +114,7 @@
 
 ---
 
-2) 기존 PEP 그룹에 PEP 추가
+#### 2) 기존 PEP 그룹에 PEP 추가
 - Description: 기존의 PEP 그룹에 선택한 PEP를 추가한다.
 - URL: /groups (POST)
 - Parameters
@@ -137,7 +131,7 @@
 
 ---
 
-3) 유저를 PEP 그룹에 추가
+#### 3) 유저를 PEP 그룹에 추가
 - Description
 	- 선택한 PEP가 이미 속한 그룹이 있는 경우, 인증 후 유저를 PEP 그룹에 추가한다.
 	- 적법한 유저는 그룹의 패스워드를 이미 알고있다고 가정한다.
@@ -156,7 +150,7 @@
 
 ---
 
-4) Search PEP Group
+#### 4) Search PEP Group
 - Description: 
 - URL: /groups/{userId}/{pepId} (GET)
 - Parameters
@@ -175,13 +169,9 @@
 | User not found | { "error" : "No User Info" } | 적법한 유저가 아닌경우의 에러메시지[[Note 5](PlatformManager#notes)]. |
 
 
----
+### 3. Get PEP Group Profile for given User
 
-#### 3. Get PEP Group Profile for given User
-
----
-
-1) Get PEP Profiles
+#### 1) Get PEP Profiles
 - Description
 	- 유저가 속한 모든 PEP 그룹에 대한 정보를 반환한다.
 	- PEP 그룹 프로필에는 그룹에 속한 PEP 프로필과 디바이스 프로필이 포함된다.
@@ -230,11 +220,9 @@
 
 ---
 
-#### 4. Device Registration
+### 4. Device Registration
 
----
-
-1) Update Devices
+#### 1) Update Devices
 - Description: 디바이스 등록 기능. 기 등록된 디바이스를 업데이트 할 수도 있다.
 - URL: devices/{pepId} (POST)
 - Parameters
@@ -246,11 +234,11 @@
 
 - Response: { "success" : true/false }
 
-#### 5. PDP
-
 ---
 
-1) Evaluate Request
+### 5. PDP
+
+#### 1) Evaluate Request
 - Description: PEP로부터 접근제어 요청을 받아 PDP 정책 평가 결과를 반환한다.
 - URL: /evaluate (POST)
 - Request(Example)
@@ -291,7 +279,7 @@
 
 ---
 
-2) Reload PDP
+#### 2) Reload PDP
 - Description
 	- Balana PDP 엔진을 선택한 PDP로 리로드한다.
 	- config.xml 파일에 PDP들이 설정되어있다.
