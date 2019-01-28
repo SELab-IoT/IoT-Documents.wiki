@@ -75,34 +75,36 @@ Platform Manager로부터 유저가 속한 모든 PEP Group의 PEP 목록을 가
 <img width="33%" height="33%" alt="등록된 PEP 목록 : 선택지" src="pictures/AndroidApplication/PEPListActivity_OnPEPSelected.jpg" />  
 
 PEP 목록 선택시 2개의 선택지를 보여준다.
-1. Device 등록
-  - PEP 주변의 디바이스를 등록한다.
-2. Device 사용
-  - 해당 PEP에 등록된 디바이스를 사용한다.
-    (* 실제 등록 정보는 PEP가 아닌 Platform Manager에 저장되어 있다.)
 
 1. Device 등록
+PEP 주변의 디바이스를 등록한다.  
+1.1. PEP 주변 블루투스 디바이스 검색
 <img width="33%" height="33%" alt="Device 등록" src="pictures/AndroidApplication/DeviceRegistrationActivity.jpg" />  
 
 PEP 주변의 블루투스 디바이스 목록을 검색하여 보여준다(약 6초정도 소요).  
 'PEP 주변의 연결 가능한 DEVICE 검색' 버튼 클릭시 다시 검색하여 목록을 새로고침한다.
 
+1.2. 디바이스 등록 완료
 <img width="33%" height="33%" alt="Device 등록 완료" src="pictures/AndroidApplication/DeviceRegistrationActivity_OnSuccess.jpg" />  
 
-목록의 Device에 문제가 없다면(전원 혹은 블루투스가 꺼져있거나, 플랫폼에 적합한 디바이스가 아닌 경우) 등록이 완료된다.  
+사용자는 등록하기 원하는 디바이스를 선택한다.
+선택한 디바이스에 문제가 없다면(전원 혹은 블루투스가 꺼져있거나, 플랫폼에 적합한 디바이스가 아닌 경우) 등록이 완료된다.  
 
 
 2. Device 사용
+해당 PEP에 등록된 디바이스를 사용한다(* 실제 등록 정보는 PEP가 아닌 Platform Manager에 저장되어 있다.).  
+2.1. 사용 가능한 디바이스 목록
 <img width="33%" height="33%" alt="Device 사용" src="pictures/AndroidApplication/DeviceListActivity.jpg" />  
 
 등록된 Device 목록을 보여준다.  
 해당 정보는 Platform Manager로부터 가져온다.
 
-
+2.2. 선택한 디바이스의 액션 목록
 <img width="33%" height="33%" alt="Device 사용 : 액션 목록" src="pictures/AndroidApplication/ActionListActivity.jpg" />  
 
 선택한 Device에서 사용 가능한 행동(액션)들의 목록을 보여준다.  
 
+2.3. 선택한 액션 수행
 | 파라미터 입력 | 액션 성공 |
 | -- | -- |
 |<img alt="Device 사용 : 액션 목록 : 파라미터 입력" src="pictures/AndroidApplication/ActionExecuteActivity.jpg" />|<img alt="Device 사용 : 액션 목록 : 성공" src="pictures/AndroidApplication/ActionExecuteActivity_OnSuccess.jpg" />|
