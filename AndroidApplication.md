@@ -38,7 +38,7 @@
 #### Usage
 
 ##### Main Menu
-![메인 메뉴](pictures/AndroidApplication/MainMenuActivity.jpg){: width="25%" height="25%"}
+![메인 메뉴](pictures/AndroidApplication/MainMenuActivity.jpg)
 애플리케이션 시작시의 첫 화면이다.
 유저는 '새 PEP 등록', '등록된 PEP 목록', '정책 작성' 중 하나의 메뉴를 선택할 수 있다.
 앱 실행시 미리 등록해둔 유저로 자동 로그인되도록 만들어놓은 상태이다.
