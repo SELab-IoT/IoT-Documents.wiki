@@ -46,6 +46,9 @@
  
 ### REST API
 #### 1. Login
+
+---
+
 1) Login
 - Description
   - 플랫폼 매니저에 로그인하여 세션키를 발급받는다. 
@@ -65,6 +68,8 @@
 | Login Success | {"sessionKey" : "발급된 세션키"} | 로그인 성공시 세션키를 발급하여 반환한다. |
 | Login Failed | {"error" : "실패 이유"} | 로그인 실패시 실패 사유를 반환한다. |
 
+---
+
 2) Check Session Key
 - Description
 	- 세션키가 유효한 세션키인지 확인한다.
@@ -79,6 +84,8 @@
 
 - Response: { "authenticated" : true/false }
 
+---
+
 3) Login User List (For Debug Only)
 - Description
 	- 현재 로그인된 모든 유저들의 ID와 세션키를 보여준다.
@@ -89,6 +96,9 @@
 
 
 #### 2. PEP Registration[[Note 4](PlatformManager#notes)]
+
+---
+
 1) 새 PEP 그룹 생성 후 PEP 추가
 - Description: 새 PEP 그룹을 생성하고 선택한 PEP를 그룹에 추가한다.
 - URL: /groups (POST)
@@ -104,6 +114,9 @@
 - Response
   { "success" : true/false, "reason" : "success가 false인 경우 실패 원인" }
 
+
+---
+
 2) 기존 PEP 그룹에 PEP 추가
 - Description: 기존의 PEP 그룹에 선택한 PEP를 추가한다.
 - URL: /groups (POST)
@@ -117,6 +130,9 @@
 
 - Response: 
   { "success" : true/false, "reason" : "success가 false인 경우 실패 원인" }
+
+
+---
 
 3) 유저를 PEP 그룹에 추가
 - Description
@@ -133,6 +149,9 @@
 
 - Response
   { "success" : true/false, "reason" : "success가 false인 경우 실패 원인" }
+
+
+---
 
 4) Search PEP Group
 - Description: 
@@ -153,6 +172,9 @@
 | User not found | { "error" : "No User Info" } | 적법한 유저가 아닌경우의 에러메시지[[Note 5](PlatformManager#notes)]. |
 
 #### 3. Get PEP Group Profile for given User
+
+---
+
 1) Get PEP Profiles
 - Description
 	- 유저가 속한 모든 PEP 그룹에 대한 정보를 반환한다.
@@ -200,6 +222,9 @@
 ]</code></pre>
 
 #### 4. Device Registration
+
+---
+
 1) Update Devices
 - Description: 디바이스 등록 기능. 기 등록된 디바이스를 업데이트 할 수도 있다.
 - URL: devices/{pepId} (POST)
@@ -213,6 +238,9 @@
 - Response: { "success" : true/false }
 
 #### 5. PDP
+
+---
+
 1) Evaluate Request
 - Description: PEP로부터 접근제어 요청을 받아 PDP 정책 평가 결과를 반환한다.
 - URL: /evaluate (POST)
@@ -250,6 +278,9 @@
 	&lt/Result&gt
 &lt/Response&gt
 </code></pre>
+
+
+---
 
 2) Reload PDP
 - Description
