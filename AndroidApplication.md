@@ -103,7 +103,7 @@ PEP 주변의 블루투스 디바이스 목록을 검색하여 보여준다(약 
 등록된 Device 목록을 보여준다.  
 해당 정보는 Platform Manager로부터 가져온다.
 
-2.2. 선택한 디바이스의 액션 목록
+2.2. 선택한 디바이스의 액션 목록  
 <img width="33%" height="33%" alt="Device 사용 : 액션 목록" src="pictures/AndroidApplication/ActionListActivity.jpg" />  
 
 선택한 Device에서 사용 가능한 행동(액션)들의 목록을 보여준다.  
@@ -111,7 +111,7 @@ PEP 주변의 블루투스 디바이스 목록을 검색하여 보여준다(약 
 2.3. 선택한 액션 수행
 | 파라미터 입력 | 액션 성공 |
 | -- | -- |
-|<img alt="Device 사용 : 액션 목록 : 파라미터 입력" src="pictures/AndroidApplication/ActionExecuteActivity.jpg" />|<img alt="Device 사용 : 액션 목록 : 성공" src="pictures/AndroidApplication/ActionExecuteActivity_OnSuccess.jpg" />|
+|<img width="50%" alt="Device 사용 : 액션 목록 : 파라미터 입력" src="pictures/AndroidApplication/ActionExecuteActivity.jpg" />|<img width="50%" alt="Device 사용 : 액션 목록 : 성공" src="pictures/AndroidApplication/ActionExecuteActivity_OnSuccess.jpg" />|
 
 선택한 행동(액션)의 파라미터를 입력하는 액티비티이다.  
 구현의 편의상 문자열로 직접 입력받는다.  
