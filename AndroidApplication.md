@@ -109,6 +109,7 @@ PEP 주변의 블루투스 디바이스 목록을 검색하여 보여준다(약 
 선택한 Device에서 사용 가능한 행동(액션)들의 목록을 보여준다.  
 
 2.3. 선택한 액션 수행
+
 | 파라미터 입력 | 액션 성공 |
 | -- | -- |
 |<img width="50%" alt="Device 사용 : 액션 목록 : 파라미터 입력" src="pictures/AndroidApplication/ActionExecuteActivity.jpg" />|<img width="50%" alt="Device 사용 : 액션 목록 : 성공" src="pictures/AndroidApplication/ActionExecuteActivity_OnSuccess.jpg" />|
