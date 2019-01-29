@@ -64,7 +64,8 @@ PEP와 미리 페어링 되어있어야 한다(연결되어 있을 필요는 없
 
 	
 2. PEP가 이미 플랫폼에 등록되어 있다면, 유저가 해당 PEP가 속한 PEP Group에 가입하기 위한 패스워드를 입력받는다.
-<img width="33%" height="33%" alt="PEP Group 가입을 위한 패스워드 입력" src="pictures/AndroidApplication/PEPRegistrationActivity_AddUserToGroup.jpg" />    
+<img width="33%" height="33%" alt="PEP Group 가입을 위한 패스워드 입력" src="pictures/AndroidApplication/PEPRegistrationActivity_AddUserToGroup.jpg" />  
+
 적법한 유저는 PEP Group의 패스워드를 알고 있다고 가정한다.
 
 새 PEP 등록 과정을 거친 후, 유저와 PEP, PEP Group간의 관계가 Platform Manager에 업데이트 된다.
