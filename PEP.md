@@ -13,9 +13,6 @@
 - 외부에서 ip를 통해 접속할 수 있어야 한다.
   - 즉, 공인, 고정 아이피가 할당되어 있어야 한다.
 
-### Architecture
-![PEP 아키텍처](pictures/PEP/PEP_Architecture.png)
-
 ### Bluetooth API
 #### 1. Get PEP Profile
 - Description: PEP 프로필을 파일을 읽고 반환한다.  C로 작성된 별도의 프로그램에서 처리한다[[Note 1](PEP#notes)].
@@ -71,7 +68,7 @@
 
 
 ### Architecture
-![PEP 아키텍처](pictures/PEP/architecture.png)
+![PEP 아키텍처](pictures/PEP/PEP_Architecture.png)
  #### Package Description
  - bluetooth-server - PEP 프로필만을 반환하는 블루투스 서버이다.
  - http-server - 실질적으로 PEP 역할을 수행하는 서버이다.
