@@ -14,7 +14,7 @@
   - 즉, 공인, 고정 아이피가 할당되어 있어야 한다.
 
 ### Architecture
-![PEP 아키텍처](/pictures/PEP/PEP_Architecture.png)
+![PEP 아키텍처](/pictures/PEP/architecture.png)
 
 ### Bluetooth API
 #### 1. Get PEP Profile
