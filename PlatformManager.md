@@ -305,7 +305,7 @@
 ### Getting Started
 
 #### GitHub 
-- https://github.com/SELab-IoT/IoT-PlatformManager
+- https://github.com/SELab-IoT/IoT_PlatformManager
 
 #### Usage
 
