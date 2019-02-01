@@ -13,6 +13,8 @@
 - 외부에서 ip를 통해 접속할 수 있어야 한다.
   - 즉, 공인, 고정 아이피가 할당되어 있어야 한다.
 
+### Architecture
+![PEP 아키텍처](/pictures/PEP/PEP_Architecture.png)
 
 ### Bluetooth API
 #### 1. Get PEP Profile
